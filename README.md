@@ -1,9 +1,9 @@
-# Copper & Thyme — free editorial preview
+# Copper & Thyme — V1.1 review preview
 
-Open the tested build in Safari:
+Free HTTPS preview of the detailed cook-along build. No account, no billing.
 
-https://htmlpreview.github.io/?https://raw.githubusercontent.com/jcohn1038-ai/Copper-Thyme-preview/6015723eb41917c5b6c6cab34fdfb5e24b77ac4b/demo/index.html
+Source: `jcohn1038-ai/Copper-Thyme` branch `content/detailed-cook-alongs` commit `cf6c74db37b255c8032fa8ae41cd1db237d1a285`.
 
-That commit (`6015723eb41917c5b6c6cab34fdfb5e24b77ac4b`) is the journal: 20 recipes, search and filters, cooking mode, timer, print/PDF, saved recipes, and kitchen inventory. No account and no paid features. Saves stay in the browser.
+This tree is a byte-for-byte copy of `demo/` and `data/equipment/` from that commit: 20 recipes, 254 cooking steps, 8 baking recipes, grouped ingredients, preparation plans, sensory checkpoints, troubleshooting, up to 12 named timers, and the existing equipment catalog. Recipe text is unchanged.
 
-Source of truth remains the private `prototype/v1-editorial` branch of `jcohn1038-ai/Copper-Thyme`. This repository only publishes the static demo.
+Open `demo/index.html` through the pinned preview link recorded on draft pull request #2.
