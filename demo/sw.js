@@ -1,5 +1,5 @@
 /* Cache only the public application shell and explicitly scoped public assets. */
-const CACHE='ct-shell-v1.4-uat-01';
+const CACHE='ct-shell-v1.5.1-02';
 const root=new URL('./',self.location.href);
 const shell=['index.html','style.css','recipes.js','app.js','manifest.webmanifest','icon.svg'].map(p=>new URL(p,root).href);
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(shell.map(url=>new Request(url,{cache:'reload'})));await self.skipWaiting()})()));
