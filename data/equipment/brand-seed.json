@@ -1,0 +1,2617 @@
+{
+  "version": 1,
+  "notes": "Discovery candidates only; source links are retailer research starting points, not proof of every brand or model. Additional candidates require research. Custom brands must be supported.",
+  "sources": [
+    "https://cutleryandmore.com/pages/top-brands",
+    "https://www.chefknivestogo.com/kitchen-knives.html",
+    "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products",
+    "https://www.williams-sonoma.com/pages/brand-shop/",
+    "https://www.surlatable.com/brands/"
+  ],
+  "brands": [
+    {
+      "id": "enso",
+      "name": "Enso",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "global",
+      "name": "Global",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "hatsukokoro",
+      "name": "Hatsukokoro",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "bob-kramer",
+      "name": "Bob Kramer",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "yu-kurosaki",
+      "name": "Yu Kurosaki",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "mac",
+      "name": "MAC",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "messermeister",
+      "name": "Messermeister",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "miyabi",
+      "name": "Miyabi",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "nigara",
+      "name": "Nigara",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "senzo",
+      "name": "Senzo",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "shun",
+      "name": "Shun",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "steelport",
+      "name": "STEELPORT",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "sakai-takayuki",
+      "name": "Sakai Takayuki",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "tojiro",
+      "name": "Tojiro",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "victorinox",
+      "name": "Victorinox",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "wusthof",
+      "name": "Wüsthof",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "yaxell",
+      "name": "Yaxell",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "yoshikane",
+      "name": "Yoshikane",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "zanmai",
+      "name": "Zanmai",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "zuma",
+      "name": "Zuma",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "zwilling",
+      "name": "Zwilling",
+      "categories": [
+        "cutlery",
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://cutleryandmore.com/pages/top-brands",
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "anryu-hamono",
+      "name": "Anryu Hamono",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "ariake",
+      "name": "Ariake",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "artifex",
+      "name": "Artifex",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "cck",
+      "name": "CCK",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "chopper-king",
+      "name": "Chopper King",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "daovua",
+      "name": "Daovua",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "doi",
+      "name": "Doi",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "enami",
+      "name": "Enami",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "enjin",
+      "name": "Enjin",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "fuji-cutlery-reigetsu",
+      "name": "Fuji Cutlery Reigetsu",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "gihei",
+      "name": "Gihei",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "harukaze",
+      "name": "Harukaze",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "hinokuni",
+      "name": "Hinokuni",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "shiro-kamo",
+      "name": "Shiro Kamo",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kanehide",
+      "name": "Kanehide",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kanetsugu",
+      "name": "Kanetsugu",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "karaku",
+      "name": "Karaku",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kanta-okada",
+      "name": "Kanta-Okada",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "katayama",
+      "name": "Katayama",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "yoshimi-kato",
+      "name": "Yoshimi Kato",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kawasaki-kajiya",
+      "name": "Kawasaki Kajiya",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kikuichi",
+      "name": "Kikuichi",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kitaoka",
+      "name": "Kitaoka",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kobayashi",
+      "name": "Kobayashi",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kohetsu",
+      "name": "Kohetsu",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "konosuke",
+      "name": "Konosuke",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kotetsu",
+      "name": "Kotetsu",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kurotori",
+      "name": "Kurotori",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "makoto",
+      "name": "Makoto",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "masakage",
+      "name": "Masakage",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "masutani",
+      "name": "Masutani",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "matsubara",
+      "name": "Matsubara",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "miki-hamono",
+      "name": "Miki Hamono",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "mikisyo-hamono",
+      "name": "Mikisyo Hamono",
+      "categories": [
+        "cutlery"
+      ],
+      "discoverySources": [
+        "https://www.chefknivestogo.com/kitchen-knives.html"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "williams-sonoma",
+      "name": "Williams Sonoma",
+      "categories": [
+        "cookware",
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products",
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "all-clad",
+      "name": "All-Clad",
+      "categories": [
+        "cookware",
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products",
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "le-creuset",
+      "name": "Le Creuset",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "calphalon",
+      "name": "Calphalon",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "staub",
+      "name": "Staub",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "mauviel",
+      "name": "Mauviel",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "anolon",
+      "name": "Anolon",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "emile-henry",
+      "name": "Emile Henry",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "fissler",
+      "name": "Fissler",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "finex",
+      "name": "FINEX",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "greenpan",
+      "name": "GreenPan",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "hestan",
+      "name": "Hestan",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "lagostina",
+      "name": "Lagostina",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "lodge",
+      "name": "Lodge",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "nordic-ware",
+      "name": "Nordic Ware",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "ruffoni",
+      "name": "Ruffoni",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "scanpan",
+      "name": "Scanpan",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "swiss-diamond",
+      "name": "Swiss Diamond",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "cuisinart",
+      "name": "Cuisinart",
+      "categories": [
+        "cookware",
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products",
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "made-in",
+      "name": "Made In",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "mackenzie-childs",
+      "name": "MacKenzie-Childs",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "smithey",
+      "name": "Smithey",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "demeyere",
+      "name": "Demeyere",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kuhn-rikon",
+      "name": "Kuhn Rikon",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "de-buyer",
+      "name": "de Buyer",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "sur-la-table",
+      "name": "Sur La Table",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "viking",
+      "name": "Viking",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "cristel",
+      "name": "Cristel",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "caraway",
+      "name": "Caraway",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "woll",
+      "name": "Woll",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "swissmar",
+      "name": "Swissmar",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "whirley-pop",
+      "name": "Whirley Pop",
+      "categories": [
+        "cookware"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/on/demandware.store/Sites-SLT-Site/default/Nav-Show?cat=products"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "breville",
+      "name": "Breville",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "vitamix",
+      "name": "Vitamix",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kitchenaid",
+      "name": "KitchenAid",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "instant-pot",
+      "name": "Instant Pot",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "brim",
+      "name": "Brim",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "chef-schoice",
+      "name": "Chef'sChoice",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "cruxgg",
+      "name": "CRUXGG",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "de-longhi",
+      "name": "De'Longhi",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "jura",
+      "name": "Jura",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "miele",
+      "name": "Miele",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "nespresso",
+      "name": "Nespresso",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "philips",
+      "name": "Philips",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "ooni",
+      "name": "Ooni",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "saeco",
+      "name": "Saeco",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "smeg",
+      "name": "Smeg",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "technivorm",
+      "name": "Technivorm",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "wolf-gourmet",
+      "name": "Wolf Gourmet",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "ankarsrum",
+      "name": "Ankarsrum",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "anova",
+      "name": "Anova",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "bamix",
+      "name": "Bamix",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "baratza",
+      "name": "Baratza",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "bosch",
+      "name": "Bosch",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "dualit",
+      "name": "Dualit",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "fellow",
+      "name": "Fellow",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "ge-appliances",
+      "name": "GE Appliances",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "lelit",
+      "name": "Lelit",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "ninja",
+      "name": "Ninja",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "rocket-espresso",
+      "name": "Rocket Espresso",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "zojirushi",
+      "name": "Zojirushi",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "aarke",
+      "name": "Aarke",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "ascaso",
+      "name": "Ascaso",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "blendtec",
+      "name": "Blendtec",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "terra-kaffe",
+      "name": "Terra Kaffe",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "balmuda",
+      "name": "Balmuda",
+      "categories": [
+        "appliances"
+      ],
+      "discoverySources": [
+        "https://www.williams-sonoma.com/pages/brand-shop/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "oxo",
+      "name": "OXO",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "peugeot",
+      "name": "Peugeot",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "microplane",
+      "name": "Microplane",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "chef-n",
+      "name": "Chef'n",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "epicurean",
+      "name": "Epicurean",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "joseph-joseph",
+      "name": "Joseph Joseph",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "paderno",
+      "name": "Paderno",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "ateco",
+      "name": "Ateco",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "silpat",
+      "name": "Silpat",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "usa-pan",
+      "name": "USA Pan",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "mason-cash",
+      "name": "Mason Cash",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "rosti",
+      "name": "Rosti",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "nostik",
+      "name": "NoStik",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "john-boos",
+      "name": "John Boos",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "jk-adams",
+      "name": "JK Adams",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "zyliss",
+      "name": "Zyliss",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "dexas",
+      "name": "Dexas",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "marcato",
+      "name": "Marcato",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "taylor",
+      "name": "Taylor",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "tovolo",
+      "name": "Tovolo",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "teakhaus",
+      "name": "Teakhaus",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "enclume",
+      "name": "Enclume",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "brod-taylor",
+      "name": "Brod & Taylor",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kuchenprofi",
+      "name": "Küchenprofi",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kilner",
+      "name": "Kilner",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "anyday",
+      "name": "Anyday",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "birkmann",
+      "name": "Birkmann",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "dreamfarm",
+      "name": "Dreamfarm",
+      "categories": [
+        "tools"
+      ],
+      "discoverySources": [
+        "https://www.surlatable.com/brands/"
+      ],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "moritaka",
+      "name": "Moritaka",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "tramontina",
+      "name": "Tramontina",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "t-fal",
+      "name": "T-fal",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "cuckoo",
+      "name": "Cuckoo",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "hasegawa",
+      "name": "Hasegawa",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "rosle",
+      "name": "Rösle",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "benriner",
+      "name": "Benriner",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "falk",
+      "name": "Falk",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "matfer-bourgeat",
+      "name": "Matfer Bourgeat",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "darto",
+      "name": "Darto",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "camp-chef",
+      "name": "Camp Chef",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "field-company",
+      "name": "Field Company",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "farberware",
+      "name": "Farberware",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "tupperware",
+      "name": "Tupperware",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "pyrex",
+      "name": "Pyrex",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "anchor-hocking",
+      "name": "Anchor Hocking",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "hamilton-beach",
+      "name": "Hamilton Beach",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "oster",
+      "name": "Oster",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "black-decker",
+      "name": "Black+Decker",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "mercer-culinary",
+      "name": "Mercer Culinary",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "dexter-russell",
+      "name": "Dexter-Russell",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "f-dick",
+      "name": "F. Dick",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "sabatier",
+      "name": "Sabatier",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "opinel",
+      "name": "Opinel",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "robert-herder",
+      "name": "Robert Herder",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "boker",
+      "name": "Böker",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "arcos",
+      "name": "Arcos",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kai",
+      "name": "Kai",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "masamoto",
+      "name": "Masamoto",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "misono",
+      "name": "Misono",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "aritsugu",
+      "name": "Aritsugu",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "suisin",
+      "name": "Suisin",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "takamura",
+      "name": "Takamura",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "gesshin",
+      "name": "Gesshin",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "hitohira",
+      "name": "Hitohira",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "sakai-kikumori",
+      "name": "Sakai Kikumori",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "sakai-jikko",
+      "name": "Sakai Jikko",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kagekiyo",
+      "name": "Kagekiyo",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "tetsujin",
+      "name": "Tetsujin",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "toyama",
+      "name": "Toyama",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "watanabe",
+      "name": "Watanabe",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "munetoshi",
+      "name": "Munetoshi",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "yoshihiro",
+      "name": "Yoshihiro",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "chosera",
+      "name": "Chosera",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "naniwa",
+      "name": "Naniwa",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "shapton",
+      "name": "Shapton",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "king",
+      "name": "King",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "suehiro",
+      "name": "Suehiro",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "thermoworks",
+      "name": "ThermoWorks",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "escali",
+      "name": "Escali",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "salter",
+      "name": "Salter",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "ozeri",
+      "name": "Ozeri",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "samsung",
+      "name": "Samsung",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "lg",
+      "name": "LG",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "whirlpool",
+      "name": "Whirlpool",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "frigidaire",
+      "name": "Frigidaire",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "maytag",
+      "name": "Maytag",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "amana",
+      "name": "Amana",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "ge",
+      "name": "GE",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "cafe",
+      "name": "Café",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "west-bend",
+      "name": "West Bend",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "presto",
+      "name": "Presto",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "dash",
+      "name": "Dash",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "cosori",
+      "name": "Cosori",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "powerxl",
+      "name": "PowerXL",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "crock-pot",
+      "name": "Crock-Pot",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "blackstone",
+      "name": "Blackstone",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "weber",
+      "name": "Weber",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "traeger",
+      "name": "Traeger",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "griswold",
+      "name": "Griswold",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "wagner",
+      "name": "Wagner",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "revere-ware",
+      "name": "Revere Ware",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "corningware",
+      "name": "CorningWare",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "visions",
+      "name": "Visions",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "magnalite",
+      "name": "Magnalite",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "vollrath",
+      "name": "Vollrath",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "winco",
+      "name": "Winco",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "update-international",
+      "name": "Update International",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "thunder-group",
+      "name": "Thunder Group",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "ikea",
+      "name": "IKEA",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "mainstays",
+      "name": "Mainstays",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "goodcook",
+      "name": "GoodCook",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "wilton",
+      "name": "Wilton",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "fat-daddio-s",
+      "name": "Fat Daddio's",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "chicago-metallic",
+      "name": "Chicago Metallic",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "fox-run",
+      "name": "Fox Run",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "rsvp-international",
+      "name": "RSVP International",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "norpro",
+      "name": "Norpro",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "progressive",
+      "name": "Progressive",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "rubbermaid",
+      "name": "Rubbermaid",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "cambro",
+      "name": "Cambro",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "carlisle",
+      "name": "Carlisle",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "cangshan",
+      "name": "Cangshan",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "schmidt-brothers",
+      "name": "Schmidt Brothers",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "kyocera",
+      "name": "Kyocera",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "cuisine-pro",
+      "name": "Cuisine::pro",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "laguiole-en-aubrac",
+      "name": "Laguiole en Aubrac",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "berti",
+      "name": "Berti",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "michel-bras",
+      "name": "Michel Bras",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    },
+    {
+      "id": "chantal",
+      "name": "Chantal",
+      "categories": [],
+      "discoverySources": [],
+      "status": "candidate",
+      "modelSpecsVerified": false
+    }
+  ]
+}

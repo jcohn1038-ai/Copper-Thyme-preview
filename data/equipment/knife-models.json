@@ -1,0 +1,119 @@
+[
+  {
+    "brandId": "tojiro",
+    "line": "Classic",
+    "aliases": [
+      "DP"
+    ],
+    "sku": "F-808",
+    "type": "gyuto",
+    "bladeMm": 210,
+    "weightG": 187,
+    "steel": "VG10",
+    "cladding": "stainless",
+    "hardnessHrc": [
+      60,
+      60
+    ],
+    "edgeDegreesPerSide": [
+      9,
+      12
+    ],
+    "bevel": "double",
+    "handle": "Micarta",
+    "source": "https://cutleryandmore.com/collections/tojiro/products/tojiro-dp-chefs-knife-13709",
+    "verification": "retailer-reported",
+    "checked": "2026-12-04"
+  },
+  {
+    "brandId": "tojiro",
+    "line": "Classic",
+    "aliases": [
+      "DP"
+    ],
+    "sku": "F-809",
+    "type": "gyuto",
+    "bladeMm": 240,
+    "weightG": 260,
+    "steel": "VG10",
+    "cladding": "stainless",
+    "hardnessHrc": [
+      60,
+      60
+    ],
+    "edgeDegreesPerSide": [
+      9,
+      12
+    ],
+    "bevel": "double",
+    "handle": "Micarta",
+    "source": "https://cutleryandmore.com/collections/tojiro/products/tojiro-dp-chefs-knife-13710",
+    "verification": "retailer-reported",
+    "checked": "2026-12-04"
+  },
+  {
+    "brandId": "tojiro",
+    "line": "Classic",
+    "aliases": [
+      "DP"
+    ],
+    "sku": "F-810",
+    "type": "gyuto",
+    "bladeMm": 270,
+    "weightG": 298,
+    "steel": "VG10",
+    "cladding": "stainless",
+    "hardnessHrc": [
+      60,
+      60
+    ],
+    "edgeDegreesPerSide": [
+      9,
+      12
+    ],
+    "bevel": "double",
+    "handle": "Micarta",
+    "source": "https://cutleryandmore.com/collections/tojiro/products/tojiro-dp-chefs-knife-15450",
+    "verification": "retailer-reported",
+    "checked": "2026-12-04"
+  },
+  {
+    "brandId": "tojiro",
+    "line": "Atelier",
+    "sku": "AJ-4/CH210-V63R",
+    "type": "gyuto",
+    "bladeMm": 210,
+    "weightG": 144,
+    "steel": "VG10",
+    "cladding": "stainless Damascus",
+    "hardnessHrc": [
+      60,
+      61
+    ],
+    "bevel": "double 50/50",
+    "handle": "octagonal wenge",
+    "source": "https://cutleryandmore.com/collections/tojiro-atelier/products/tojiro-atelier-gyuto-japanese-chefs-knife-42392",
+    "verification": "retailer-reported",
+    "checked": "2026-12-04"
+  },
+  {
+    "brandId": "wusthof",
+    "line": "Classic",
+    "type": "chef",
+    "bladeMm": 203.2,
+    "steel": "X50CrMoV15",
+    "hardnessHrc": [
+      58,
+      58
+    ],
+    "edgeDegreesPerSide": [
+      14,
+      14
+    ],
+    "bevel": "double",
+    "handle": "POM",
+    "source": "https://cutleryandmore.com/collections/chefs-knives/products/wusthof-classic-chefs-knife-601",
+    "verification": "retailer-reported",
+    "checked": "2026-12-04"
+  }
+]
