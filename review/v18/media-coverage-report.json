@@ -1,0 +1,22 @@
+{
+  "heroes": 28,
+  "heroTarget": 28,
+  "stages": 136,
+  "stageTarget": 147,
+  "quarantined": [
+    "bistro-steak step 13 Reduce jus and plate",
+    "golden-chicken step 5 Roast, cut-side down",
+    "leek-potato step 2 Wash thoroughly",
+    "tacos step 4 Char corn",
+    "tacos step 5 Cut kernels",
+    "egg-bites step 7 Fill the tin",
+    "egg-bites step 8 Bake",
+    "sugar-cookie step 10 Portion and roll",
+    "artisan-bread step 9 Transfer and score",
+    "artisan-bread step 12 Cool before slicing",
+    "brioche step 4 Develop gluten"
+  ],
+  "missing": [],
+  "errors": [],
+  "releaseReady": false
+}
