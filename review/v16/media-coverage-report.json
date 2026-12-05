@@ -1,0 +1,9 @@
+{
+  "heroes": 20,
+  "heroTarget": 20,
+  "stages": 129,
+  "stageTarget": 129,
+  "missing": [],
+  "errors": [],
+  "releaseReady": true
+}
