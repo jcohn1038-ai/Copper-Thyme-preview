@@ -1,9 +1,12 @@
-# Copper & Thyme — V1.1 review preview
+# Copper & Thyme — V1.3 preview files
 
-Free HTTPS preview of the detailed cook-along build. No account, no billing.
+Byte copy of the public app shell from `jcohn1038-ai/Copper-Thyme` commit `78dfb061d073c9851f023dea7039ec15452d4799` (branch `quality/v1-3-local-profile`), plus 20 generated recipe PDFs.
 
-Source: `jcohn1038-ai/Copper-Thyme` branch `content/detailed-cook-alongs` commit `cf6c74db37b255c8032fa8ae41cd1db237d1a285`.
+`demo/app.js`, `demo/recipes.js`, `demo/style.css`, `demo/index.html`, `demo/sw.js`, and `data/equipment/*` match that commit. Recipe text was not rewritten. The PDF generator in that commit renders each guide but does not write the files; the PDFs in `demo/pdfs/` were saved from that same renderer.
 
-This tree is a byte-for-byte copy of `demo/` and `data/equipment/` from that commit: 20 recipes, 254 cooking steps, 8 baking recipes, grouped ingredients, preparation plans, sensory checkpoints, troubleshooting, up to 12 named timers, and the existing equipment catalog. Recipe text is unchanged.
+Rollback tags, not overwritten:
 
-Open `demo/index.html` through the pinned preview link recorded on draft pull request #2.
+- `rollback/v1.1-cookalongs` — previous detailed cook-along preview
+- `rollback/v1.1-editorial` — earlier editorial preview
+
+GitHub Pages could not be created with the available token (`POST /pages` returns 403). Do not merge this into Copper-Thyme `main`.
