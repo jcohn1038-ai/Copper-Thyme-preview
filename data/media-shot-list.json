@@ -1,0 +1,1750 @@
+{
+  "version": 1,
+  "policy": "Original or explicitly licensed, reviewed images only; reference or AI-generated instructional imagery must be labeled, never represented as home-tested photographs. Use actual recipe quantities and cookware technique. Local optimized WebP/JPEG assets, no runtime third-party calls. Prefer 1200px hero and 900px stages, target <180 KB and <120 KB respectively. No duplicated generic finished dishes. Every recipe requires a hero and visuals for all meaningful technique checkpoints before visual release. Record credit, rights, source and approval; exact recipe version required.",
+  "recipes": [
+    {
+      "id": "bistro-steak",
+      "version": 2,
+      "title": "Butter-basted ribeye",
+      "hero": {
+        "status": "needed",
+        "brief": "A deeply browned steak, mushrooms and a shallot pan jus."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Preheat and prep potatoes",
+          "checkpoint": "Even pieces, no visible water.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Roast potatoes",
+          "checkpoint": "Cut faces contact tray; pieces spaced.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Prepare mushrooms and jus",
+          "checkpoint": "Everything beside stove before searing.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Dry and season steaks",
+          "checkpoint": "Dry surfaces, even seasoning.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Check the potatoes",
+          "checkpoint": "Golden bottom, tender interior.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Preheat skillet",
+          "checkpoint": "Oil moves freely, no smoke.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Sear first side",
+          "checkpoint": "Deep brown underside that releases.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Flip and sear edges",
+          "checkpoint": "Deep brown on both faces.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Butter-baste",
+          "checkpoint": "Foaming aromatic butter, not black.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Check temperature and rest",
+          "checkpoint": "Safe temperature; crust intact.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Brown mushrooms",
+          "checkpoint": "Brown edges, little standing water.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Add shallot and deglaze",
+          "checkpoint": "Fond dissolves; shallot translucent.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 13,
+          "title": "Reduce jus and plate",
+          "checkpoint": "Glossy sauce and crisp potatoes.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "steak-sandwich",
+      "version": 2,
+      "title": "French bistro steak sandwich",
+      "hero": {
+        "status": "needed",
+        "brief": "Caramelized shallots, mushrooms and garlic aioli."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Make the aioli",
+          "checkpoint": "Smooth, creamy, tangy spread.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Slice vegetables",
+          "checkpoint": "Even slices, garlic portions separate.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Caramelize shallots",
+          "checkpoint": "Soft sweet strips, no black edges.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Finish shallots",
+          "checkpoint": "Glossy, not watery.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Brown mushrooms",
+          "checkpoint": "Brown edges, no puddle.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Flavor mushrooms",
+          "checkpoint": "Fragrant garlic and butter.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Dry and season steak",
+          "checkpoint": "Even salt and dry surface.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Sear first side",
+          "checkpoint": "Deep brown crust.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Sear second side and baste",
+          "checkpoint": "Aromatic foaming butter and deep color.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Rest the steak",
+          "checkpoint": "Meat rested and crust intact.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Toast the rolls",
+          "checkpoint": "Crisp cut surface; soft interior.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Slice and assemble",
+          "checkpoint": "Layers distinct, bread not soaked.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "golden-chicken",
+      "version": 2,
+      "title": "Bistro golden chicken & crispy potatoes",
+      "hero": {
+        "status": "needed",
+        "brief": "Crisp potatoes, earthy mushrooms and glossy butter jus."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Start the potatoes",
+          "checkpoint": "All cut surfaces submerged; oven heating.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Prepare the vegetables",
+          "checkpoint": "Thin even onion strips, separate garlic, dry mushrooms.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Prepare the chicken",
+          "checkpoint": "A barely visible, even flour coating.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Dry and season the potatoes",
+          "checkpoint": "No water droplets; a light coating of oil and seasoning.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Roast, cut-side down",
+          "checkpoint": "Potatoes are spaced, not piled. The tray is in the center of the oven.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Heat the skillet",
+          "checkpoint": "Oil shimmers lightly and butter foams without smoking.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Sear the first side",
+          "checkpoint": "A golden underside and easy release from the pan.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Finish and rest the chicken",
+          "checkpoint": "Golden crust; thermometer at or above 165°F.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Brown the mushrooms",
+          "checkpoint": "Little or no standing liquid; deep brown edges.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Soften the onions",
+          "checkpoint": "Soft, golden, sweet-smelling onion strips.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Check and flip the potatoes",
+          "checkpoint": "Crisp exterior, fork-tender center.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Add garlic and deglaze",
+          "checkpoint": "Garlic smells fragrant, not burnt; browned fond dissolves into stock.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 13,
+          "title": "Reduce the jus",
+          "checkpoint": "Liquid lightly coats a spoon; it is not watery.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 14,
+          "title": "Finish the sauce",
+          "checkpoint": "Glossy sauce that coats a spoon.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 15,
+          "title": "Warm the chicken and plate",
+          "checkpoint": "Hot chicken, glossy jus, crisp potato surfaces.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "poulet-citron",
+      "version": 2,
+      "title": "Poulet au citron",
+      "hero": {
+        "status": "needed",
+        "brief": "Lemon, herbs and a silky pan sauce."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Prepare aromatics",
+          "checkpoint": "Separate piles; no white lemon pith.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Divide the butter",
+          "checkpoint": "Cold cubes held separately.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Season chicken",
+          "checkpoint": "Thin, dry coating.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Heat skillet",
+          "checkpoint": "Oil flows and lightly shimmers.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Sear smooth side",
+          "checkpoint": "Deep golden crust.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Turn and cook",
+          "checkpoint": "Second side browns; meat firms.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Butter-baste",
+          "checkpoint": "Fragrant butter, golden surface.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Check doneness and rest",
+          "checkpoint": "Safe temperature and clear cooked texture.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Prepare pan",
+          "checkpoint": "Brown bits on pan, not a puddle of grease.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Sweat shallot and garlic",
+          "checkpoint": "Translucent shallot and fragrant garlic.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Deglaze and reduce",
+          "checkpoint": "Sauce lightly coats spoon.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Mount with cold butter",
+          "checkpoint": "Glossy emulsified sauce.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 13,
+          "title": "Plate",
+          "checkpoint": "Golden chicken with bright, silky jus.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "mushroom-veloute",
+      "version": 2,
+      "title": "Wild mushroom velouté",
+      "hero": {
+        "status": "needed",
+        "brief": "Deeply browned mushrooms and a velvety finish."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Roast the garlic",
+          "checkpoint": "Cloves squeeze out easily; golden, not burnt.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Prepare mushrooms",
+          "checkpoint": "Dry, even pieces.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Prepare remaining ingredients",
+          "checkpoint": "All liquids measured; flour ready.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Heat the pot",
+          "checkpoint": "Butter foams lightly, not smoking.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Brown mushrooms in batches",
+          "checkpoint": "Brown edges and little standing liquid.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Check garlic",
+          "checkpoint": "Soft roasted garlic paste.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Soften shallots",
+          "checkpoint": "Shallots translucent and aromatic.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Cook the flour",
+          "checkpoint": "Thin flour coating; no dry pockets.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Deglaze",
+          "checkpoint": "Fond lifts into liquid; little free liquid remains.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Simmer the soup",
+          "checkpoint": "Small steady bubbles; flavors meld.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Blend safely",
+          "checkpoint": "Uniform smooth soup.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Add cream and adjust texture",
+          "checkpoint": "Soup lightly coats a spoon.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 13,
+          "title": "Brown the final butter",
+          "checkpoint": "Amber flecks, nutty aroma.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 14,
+          "title": "Crisp the garnish",
+          "checkpoint": "Crisp edges.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 15,
+          "title": "Finish and serve",
+          "checkpoint": "Balanced earthy flavor, glossy finish.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "leek-potato",
+      "version": 2,
+      "title": "Leek & potato soup",
+      "hero": {
+        "status": "needed",
+        "brief": "A classic silky soup with sweet leeks."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Trim the leeks",
+          "checkpoint": "White and light-green sections retained.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Wash thoroughly",
+          "checkpoint": "No visible sand between layers.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Prepare potatoes",
+          "checkpoint": "Even cubes.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Melt butter",
+          "checkpoint": "Butter gently foaming.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Sweat leeks",
+          "checkpoint": "Translucent, tender leeks.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Add potatoes and stock",
+          "checkpoint": "Potatoes mostly submerged.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Simmer gently",
+          "checkpoint": "Potatoes tender enough to crush.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Blend briefly",
+          "checkpoint": "Even, creamy consistency.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Add cream",
+          "checkpoint": "Velvety, no hard boil.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Serve",
+          "checkpoint": "Soup coats spoon lightly.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "tomato-soup",
+      "version": 2,
+      "title": "Roasted tomato & garlic bisque",
+      "hero": {
+        "status": "needed",
+        "brief": "Slow-roasted tomatoes, garlic and basil."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Preheat and prepare trays",
+          "checkpoint": "Oven heating, trays ready.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Prepare Roma tomatoes",
+          "checkpoint": "Even single layer, cut surfaces exposed.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Prepare whole garlic",
+          "checkpoint": "Exposed cloves enclosed in foil.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Roast vegetables",
+          "checkpoint": "Brown tomato edges; garlic squeezes softly.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Prepare soup base",
+          "checkpoint": "Ingredients ready separately.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Sweat the onion",
+          "checkpoint": "Translucent soft onion without scorching.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Cook tomato paste",
+          "checkpoint": "Paste smells sweet and concentrated.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Combine tomatoes and stock",
+          "checkpoint": "All roasted juices captured; garlic skins removed.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Simmer",
+          "checkpoint": "Steady small bubbles; tomatoes softened.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Blend with basil",
+          "checkpoint": "Smooth red-orange purée.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Finish cream and cheese",
+          "checkpoint": "Silky, cohesive soup.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Balance and serve",
+          "checkpoint": "Bright tomato flavor and creamy texture.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "katsu",
+      "version": 2,
+      "title": "Japanese chicken katsu & ginger-garlic butter rice",
+      "hero": {
+        "status": "needed",
+        "brief": "Golden panko, rice and browned onion ginger butter."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Start the rice",
+          "checkpoint": "Rice cooker running; plan to hold cooked rice warm.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Mix the dipping sauce",
+          "checkpoint": "Smooth, tangy-sweet sauce.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Prep the aromatics",
+          "checkpoint": "Rough pieces rather than finely minced paste.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Prepare the thighs",
+          "checkpoint": "Four pieces of roughly even thickness.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Set up breading",
+          "checkpoint": "Flour, egg, panko in that order.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Coat the chicken",
+          "checkpoint": "Large panko flakes intact; no bare patches.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Heat the frying oil",
+          "checkpoint": "A panko crumb sizzles and gradually turns golden; oil never smokes.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Fry the first side",
+          "checkpoint": "Steady bubbles, amber crust.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Flip and check doneness",
+          "checkpoint": "Both sides golden; safe internal temperature.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Drain and repeat",
+          "checkpoint": "Crisp underside; oil drains away.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Brown onion and aromatics",
+          "checkpoint": "Golden onion, fragrant garlic and ginger.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Finish the aromatic butter",
+          "checkpoint": "Butter coats the onions and aromatics.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 13,
+          "title": "Fold into the rice",
+          "checkpoint": "Evenly distributed glossy onion and garlic.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 14,
+          "title": "Slice and serve",
+          "checkpoint": "Golden amber crust, juicy interior, no soggy underside.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "orange-chicken",
+      "version": 2,
+      "title": "Crispy orange chicken",
+      "hero": {
+        "status": "needed",
+        "brief": "Crisp chicken in a bright, glossy orange glaze."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Prepare rice and station",
+          "checkpoint": "Rice cooking; tools within reach.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Prepare aromatics",
+          "checkpoint": "All aromatics measured; zest separate.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Mix the sauce base",
+          "checkpoint": "Smooth liquid with no starch lumps.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Cut the chicken",
+          "checkpoint": "Even bite-sized pieces.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Build the sticky coating",
+          "checkpoint": "Tacky surface without standing liquid.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Press on the dry coating",
+          "checkpoint": "Dry, uneven starchy coating; pieces separated.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Heat the oil",
+          "checkpoint": "A tiny starch-coated piece sizzles immediately; oil does not smoke.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Fry the first batch",
+          "checkpoint": "Deep golden crust and 165°F (74°C) at the center.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Drain and fry remaining batches",
+          "checkpoint": "Each batch crisp and fully cooked.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Prepare pan for sauce",
+          "checkpoint": "Small amount of clean oil, no scorched debris.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Cook the garlic",
+          "checkpoint": "Pale, fragrant garlic.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Thicken the orange sauce",
+          "checkpoint": "A glossy glaze that clings to the spoon.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 13,
+          "title": "Add the orange zest",
+          "checkpoint": "Fresh orange aroma and balanced glaze.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 14,
+          "title": "Toss and serve immediately",
+          "checkpoint": "Glaze clings to crisp pieces instead of pooling.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "pork-belly",
+      "version": 2,
+      "title": "Sticky Korean-style pork belly",
+      "hero": {
+        "status": "needed",
+        "brief": "Caramelized pork with a sweet-spicy glaze."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Start rice",
+          "checkpoint": "Rice cooking.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Check pork",
+          "checkpoint": "Dry skinless slices, similar thickness.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Prepare garlic",
+          "checkpoint": "Small even pieces.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Mix glaze",
+          "checkpoint": "Thick but stirrable paste.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Heat skillet",
+          "checkpoint": "Pan warm, no smoke.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Render first side",
+          "checkpoint": "Gentle sizzling and golden patches.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Turn and continue",
+          "checkpoint": "Browned surfaces, safe temperature.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Remove excess grease",
+          "checkpoint": "No large pool of grease.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Glaze",
+          "checkpoint": "Shiny coating that clings.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Plate",
+          "checkpoint": "Sticky glaze and warm rice.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "tacos",
+      "version": 2,
+      "title": "Ribeye chimichurri tacos",
+      "hero": {
+        "status": "needed",
+        "brief": "Seared steak, bright herbs and charred corn."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Prepare parsley",
+          "checkpoint": "Small pieces, not mashed paste.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Mix chimichurri",
+          "checkpoint": "Loose herb sauce with oil and acid.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Prepare corn",
+          "checkpoint": "Clean dry ears.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Char corn",
+          "checkpoint": "Charred kernels, tender bite.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Cut kernels",
+          "checkpoint": "Kernels detached, not cob chunks.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Season steak",
+          "checkpoint": "Dry seasoned meat.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Sear first side",
+          "checkpoint": "Crust releases without force.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Flip and finish",
+          "checkpoint": "Both faces browned; safe temperature.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Rest and slice",
+          "checkpoint": "Thin tender strips; juices retained.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Warm tortillas",
+          "checkpoint": "Pliable, warm tortillas.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Assemble",
+          "checkpoint": "Bright herb finish and warm tortilla.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "egg-bites",
+      "version": 2,
+      "title": "Gruyère & spinach egg bites",
+      "hero": {
+        "status": "needed",
+        "brief": "Tender savory egg cups for the week."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Preheat oven",
+          "checkpoint": "Every well lightly coated.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Prepare filling",
+          "checkpoint": "Small spinach pieces, even cheese shreds.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Wilt spinach",
+          "checkpoint": "Bright green wilted leaves.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Remove excess liquid",
+          "checkpoint": "Spinach no longer dripping.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Mix eggs",
+          "checkpoint": "Even pale yellow mixture.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Combine filling",
+          "checkpoint": "Evenly dispersed filling.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Fill the tin",
+          "checkpoint": "Similar fill height in each cup.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Bake",
+          "checkpoint": "Centers do not flow or jiggle like liquid.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Rest",
+          "checkpoint": "Egg bites firm slightly as they rest.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Release and serve",
+          "checkpoint": "Intact, tender egg bites.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "choc-chip",
+      "version": 2,
+      "title": "Classic 36-hour chocolate chip cookies",
+      "hero": {
+        "status": "needed",
+        "brief": "Deep caramel flavor, crisp edges and chewy centers."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Soften and weigh the butter",
+          "checkpoint": "Soft, not shiny or melted.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Measure flour accurately",
+          "checkpoint": "Even powder with no visible baking soda clumps.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Cream butter and sugars",
+          "checkpoint": "Creamy, lighter mixture with no hard butter lumps.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Add the first egg",
+          "checkpoint": "No streaks of liquid egg.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Add the second egg and vanilla",
+          "checkpoint": "Smooth, mostly homogeneous wet mixture.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Add dry ingredients in two additions",
+          "checkpoint": "Soft dough; no large dry pockets.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Fold in chocolate",
+          "checkpoint": "Chocolate throughout dough.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Portion the dough",
+          "checkpoint": "Even-sized rounded dough balls.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Refrigerate for 36 hours",
+          "checkpoint": "Firm cold dough, no dry exposed surface.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Preheat and line the tray",
+          "checkpoint": "Oven fully preheated; tray not warm.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Space the chilled dough",
+          "checkpoint": "Plenty of room to spread.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Bake and inspect",
+          "checkpoint": "Golden edges, soft center without raw-looking wet dough.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 13,
+          "title": "Set on the hot sheet",
+          "checkpoint": "Cookies firm enough to lift without breaking.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 14,
+          "title": "Cool and evaluate",
+          "checkpoint": "Crisp perimeter, soft chewy middle.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "sugar-cookie",
+      "version": 2,
+      "title": "Brown butter sugar cookies",
+      "hero": {
+        "status": "needed",
+        "brief": "Nutty butter and a tender, vanilla-rich crumb."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Measure ingredients",
+          "checkpoint": "Exact weights, separate bowls.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Melt the butter",
+          "checkpoint": "Evenly melted butter.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Brown the butter",
+          "checkpoint": "Amber flecks, toasted aroma.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Cool butter",
+          "checkpoint": "Liquid but not hot.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Mix dry ingredients",
+          "checkpoint": "No soda lumps.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Mix wet ingredients",
+          "checkpoint": "Glossy wet mixture.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Combine dough",
+          "checkpoint": "Soft dough, not floury.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Chill",
+          "checkpoint": "Dough firm enough to scoop.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Prepare oven and tray",
+          "checkpoint": "Oven fully heated.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Portion and roll",
+          "checkpoint": "Rounded, evenly sized portions.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Bake a test cookie",
+          "checkpoint": "Light golden edge, tender center.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Cool",
+          "checkpoint": "Cookies lift without tearing.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "dark-cookie",
+      "version": 2,
+      "title": "Dark chocolate sea salt cookies",
+      "hero": {
+        "status": "needed",
+        "brief": "Dark chocolate, soft centers and flaky salt."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Soften butter",
+          "checkpoint": "Pliable but not oily.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Chop chocolate",
+          "checkpoint": "Mix of small chunks, not large slabs.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Mix dry ingredients",
+          "checkpoint": "Even brown powder.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Cream butter and sugars",
+          "checkpoint": "Creamy texture.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Add egg and vanilla",
+          "checkpoint": "No streaks of egg.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Fold in dry mixture",
+          "checkpoint": "Thick dark dough.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Fold chocolate in",
+          "checkpoint": "Chunks throughout.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Chill dough",
+          "checkpoint": "Dough not greasy or runny.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Preheat oven",
+          "checkpoint": "Fully heated oven.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Portion",
+          "checkpoint": "Similar rounded portions.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Bake and check",
+          "checkpoint": "Matte set edges; center soft.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Finish and cool",
+          "checkpoint": "Salt adheres, cookie lifts intact.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "gougeres",
+      "version": 2,
+      "title": "Gruyère, garlic & thyme gougères",
+      "hero": {
+        "status": "needed",
+        "brief": "Airy savory choux with nutty cheese."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Preheat and line the tray",
+          "checkpoint": "Tray ready before dough starts.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Weigh the flour and eggs",
+          "checkpoint": "Smooth beaten eggs; flour ready to tip in all at once.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Prepare cheese and aromatics",
+          "checkpoint": "Fine cheese shreds; topping separate.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Heat liquids",
+          "checkpoint": "Small bubbles across surface; no unmelted butter.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Add the flour",
+          "checkpoint": "No loose flour; dough begins pulling from sides.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Dry the choux dough",
+          "checkpoint": "Smooth ball, thin starchy film on stainless pan.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Cool the dough",
+          "checkpoint": "Dough warm enough to touch briefly.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Incorporate eggs gradually",
+          "checkpoint": "Dough may split initially but becomes glossy after mixing.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Check the V shape",
+          "checkpoint": "Glossy thick ribbon, not runny batter.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Fold in flavor",
+          "checkpoint": "Evenly flecked dough.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Shape the puffs",
+          "checkpoint": "12–15 evenly sized mounds that hold shape.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Bake for initial rise",
+          "checkpoint": "Puffs start rising; check through glass only.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 13,
+          "title": "Lower oven temperature",
+          "checkpoint": "Dry, deeply golden shells that hold their height.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 14,
+          "title": "Dry and serve",
+          "checkpoint": "Airy center; dry crisp exterior.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "artisan-bread",
+      "version": 2,
+      "title": "Dutch oven artisan bread",
+      "hero": {
+        "status": "needed",
+        "brief": "A crackling crust and open, rustic crumb."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Check equipment",
+          "checkpoint": "All pieces safe at target temperature.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Weigh ingredients",
+          "checkpoint": "Accurate yeast and salt measurements.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Mix dough",
+          "checkpoint": "Shaggy sticky mass.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Cover and ferment",
+          "checkpoint": "Bubbles across surface, expanded dough.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Prepare shaping surface",
+          "checkpoint": "Dough retains some bubbles.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Shape loaf",
+          "checkpoint": "Round loaf with taut surface.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Proof",
+          "checkpoint": "Dough looks expanded and springs back slowly after gentle poke.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Preheat oven",
+          "checkpoint": "Oven fully heated; vessel safely prepared.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Transfer and score",
+          "checkpoint": "Dough centered, no paper overhang near elements.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Bake covered",
+          "checkpoint": "Loaf rises in trapped steam.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Uncover and brown",
+          "checkpoint": "Crisp brown crust; fully baked interior.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Cool before slicing",
+          "checkpoint": "Crust crackles, crumb sets.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "brioche",
+      "version": 2,
+      "title": "French butter brioche",
+      "hero": {
+        "status": "needed",
+        "brief": "Tender enriched bread with a golden crust."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Prepare butter and eggs",
+          "checkpoint": "Butter holds shape but dents easily.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Combine dry ingredients",
+          "checkpoint": "Even distribution.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Add eggs and milk",
+          "checkpoint": "No large dry pockets.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Develop gluten",
+          "checkpoint": "Dough stretches rather than tearing immediately.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Add softened butter gradually",
+          "checkpoint": "Dough becomes smooth and glossy again.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Check dough",
+          "checkpoint": "Smooth elastic windowpane.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "First rise",
+          "checkpoint": "Visible increase in volume.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Chill overnight",
+          "checkpoint": "Cold workable dough.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Shape loaf",
+          "checkpoint": "Even pieces with seams underneath.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Final proof",
+          "checkpoint": "Soft, airy dough, no butter pooling.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Preheat and egg wash",
+          "checkpoint": "Even glossy coating.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Bake",
+          "checkpoint": "Golden top, center baked.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 13,
+          "title": "Cool",
+          "checkpoint": "Loaf holds shape, crumb set.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "focaccia",
+      "version": 2,
+      "title": "Rosemary & sea salt focaccia",
+      "hero": {
+        "status": "needed",
+        "brief": "Olive oil, rosemary and airy interior."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Weigh dough ingredients",
+          "checkpoint": "Accurate weights.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Mix dough",
+          "checkpoint": "Shaggy wet dough.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Rest",
+          "checkpoint": "Dough slightly smoother.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "First stretch and fold",
+          "checkpoint": "Dough tightens slightly.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Second fold",
+          "checkpoint": "Smoother, more elastic dough.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Third fold",
+          "checkpoint": "Dough holds shape better.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Bulk rise",
+          "checkpoint": "Puffy surface and bubbles.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Oil the pan",
+          "checkpoint": "Even oil film.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Stretch and proof",
+          "checkpoint": "Dough fills pan and shows bubbles.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Preheat and prepare rosemary",
+          "checkpoint": "Oven hot and topping ready.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Dimple and season",
+          "checkpoint": "Distinct dimples, visible bubbles.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Bake",
+          "checkpoint": "Golden surface, firm edges.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 13,
+          "title": "Cool and serve",
+          "checkpoint": "Crisp base, airy crumb.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    },
+    {
+      "id": "pecan-tart",
+      "version": 2,
+      "title": "Maple-bourbon pecan tart",
+      "hero": {
+        "status": "needed",
+        "brief": "Buttery tart shell with a rich pecan filling."
+      },
+      "steps": [
+        {
+          "step": 1,
+          "title": "Measure pastry ingredients",
+          "checkpoint": "Butter cold and firm.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 2,
+          "title": "Mix dry pastry ingredients",
+          "checkpoint": "Even dry mixture.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 3,
+          "title": "Rub in butter",
+          "checkpoint": "Coarse sand texture.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 4,
+          "title": "Add yolk",
+          "checkpoint": "Dough holds when pressed.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 5,
+          "title": "Chill pastry",
+          "checkpoint": "Firm disk, not sticky.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 6,
+          "title": "Roll dough",
+          "checkpoint": "Even circle larger than tart pan.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 7,
+          "title": "Line tart pan",
+          "checkpoint": "Even shell with no holes.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 8,
+          "title": "Blind-bake with weights",
+          "checkpoint": "Edges begin setting.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 9,
+          "title": "Finish blind bake",
+          "checkpoint": "Dry lightly colored base.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 10,
+          "title": "Toast pecans",
+          "checkpoint": "Nutty aroma, slightly darker nuts.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 11,
+          "title": "Mix filling",
+          "checkpoint": "Sugar mostly dissolved; no cooked egg bits.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 12,
+          "title": "Fill shell",
+          "checkpoint": "Even distribution, no overflow.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 13,
+          "title": "Bake tart",
+          "checkpoint": "Mostly set center, toasted pecans.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 14,
+          "title": "Cool and chill",
+          "checkpoint": "Filling sets as it cools.",
+          "status": "needs editorial shot selection"
+        },
+        {
+          "step": 15,
+          "title": "Make topping and serve",
+          "checkpoint": "Crisp shell and set, moist filling.",
+          "status": "needs editorial shot selection"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1565 @@
+{
+  "version": 1,
+  "policy": "20 unique finished-dish assets plus key technique assets. Every image must match the exact recipe, be original/commissioned or licensed, and be reviewed before approval. AI-generated visual references must be identified as illustrative, never passed off as a photograph of actual cooking. No text, collage borders, unrelated stock or fabricated doneness evidence. Use local optimized assets, keep source/license and attribution. Same reviewed files power cards, recipe, cooking mode and PDF. Target 1200px hero, 900px stage; no crop hides technique.",
+  "recipes": [
+    {
+      "id": "bistro-steak",
+      "version": 2,
+      "title": "Butter-basted ribeye",
+      "hero": {
+        "file": "media/bistro-steak/hero.webp",
+        "brief": "A deeply browned steak, mushrooms and a shallot pan jus.",
+        "ingredients": [
+          "400 g baby potatoes",
+          "2 tsp high-heat oil",
+          "Salt and pepper to taste",
+          "2 ribeye steaks (about 225 g each)",
+          "2 tsp high-heat oil",
+          "20 g butter",
+          "2 garlic cloves, crushed",
+          "Salt and pepper",
+          "225 g mushrooms, sliced",
+          "1 shallot, minced",
+          "10 g butter",
+          "120 ml low-sodium beef stock",
+          "1 tsp Dijon",
+          "Salt and pepper to taste"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 2,
+          "title": "Roast potatoes",
+          "file": "media/bistro-steak/step-02.webp",
+          "action": "Toss potatoes with their oil, salt and pepper. Spread on metal tray cut-side down, with room between. Roast on middle rack.",
+          "checkpoint": "Cut faces contact tray; pieces spaced.",
+          "status": "required"
+        },
+        {
+          "step": 5,
+          "title": "Check the potatoes",
+          "file": "media/bistro-steak/step-05.webp",
+          "action": "At 30 minutes lift a potato. When underside is golden, turn potatoes and roast another 5–15 minutes until fork-tender.",
+          "checkpoint": "Golden bottom, tender interior.",
+          "status": "required"
+        },
+        {
+          "step": 7,
+          "title": "Sear first side",
+          "file": "media/bistro-steak/step-07.webp",
+          "action": "Lay steaks away from you in single layer. If skillet is too small, cook sequentially. Leave undisturbed until crust forms.",
+          "checkpoint": "Deep brown underside that releases.",
+          "status": "required"
+        },
+        {
+          "step": 9,
+          "title": "Butter-baste",
+          "file": "media/bistro-steak/step-09.webp",
+          "action": "Lower heat to medium-low. Add 20 g butter and crushed garlic. Tilt pan carefully, spoon foaming butter over steaks, turning as needed.",
+          "checkpoint": "Foaming aromatic butter, not black.",
+          "status": "required"
+        },
+        {
+          "step": 11,
+          "title": "Brown mushrooms",
+          "file": "media/bistro-steak/step-11.webp",
+          "action": "Remove crushed garlic and excess grease, leaving browned fond. Add mushrooms and 10 g butter over medium to medium-high. Let released water evaporate, then stir until brown.",
+          "checkpoint": "Brown edges, little standing water.",
+          "status": "required"
+        },
+        {
+          "step": 13,
+          "title": "Reduce jus and plate",
+          "file": "media/bistro-steak/step-13.webp",
+          "action": "Simmer uncovered until liquid roughly halves and lightly coats spoon. Add resting juices, taste for salt. Serve steak, mushrooms and potatoes, spoon sauce beside or over meat.",
+          "checkpoint": "Glossy sauce and crisp potatoes.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "steak-sandwich",
+      "version": 2,
+      "title": "French bistro steak sandwich",
+      "hero": {
+        "file": "media/steak-sandwich/hero.webp",
+        "brief": "Caramelized shallots, mushrooms and garlic aioli.",
+        "ingredients": [
+          "450 g ribeye or strip steak",
+          "2 French rolls",
+          "1 tbsp avocado oil",
+          "1 tbsp butter",
+          "1 garlic clove, crushed",
+          "2 thyme sprigs",
+          "Salt and pepper",
+          "225 g cremini mushrooms",
+          "1 tbsp butter",
+          "1 garlic clove, minced",
+          "1 tsp thyme leaves",
+          "4 shallots",
+          "2 tsp butter",
+          "2 tsp balsamic vinegar",
+          "Pinch salt",
+          "4 tbsp mayonnaise (Kewpie or regular)",
+          "1 tsp Dijon",
+          "1 tsp lemon juice",
+          "1 small garlic clove, grated"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 1,
+          "title": "Make the aioli",
+          "file": "media/steak-sandwich/step-01.webp",
+          "action": "Stir mayo, Dijon, lemon and grated small garlic clove in bowl. Cover and refrigerate.",
+          "checkpoint": "Smooth, creamy, tangy spread.",
+          "status": "required"
+        },
+        {
+          "step": 3,
+          "title": "Caramelize shallots",
+          "file": "media/steak-sandwich/step-03.webp",
+          "action": "Melt 2 tsp butter over low to medium-low heat. Add shallots and pinch salt. Stir every few minutes until soft and golden.",
+          "checkpoint": "Soft sweet strips, no black edges.",
+          "status": "required"
+        },
+        {
+          "step": 5,
+          "title": "Brown mushrooms",
+          "file": "media/steak-sandwich/step-05.webp",
+          "action": "Heat wide skillet over medium-high. Add mushrooms and cook until moisture evaporates; stir occasionally. Add 1 tbsp butter when browning begins.",
+          "checkpoint": "Brown edges, no puddle.",
+          "status": "required"
+        },
+        {
+          "step": 8,
+          "title": "Sear first side",
+          "file": "media/steak-sandwich/step-08.webp",
+          "action": "Heat skillet over medium-high and add oil. Once shimmering, lay steak away from you. Leave until underside browned.",
+          "checkpoint": "Deep brown crust.",
+          "status": "required"
+        },
+        {
+          "step": 9,
+          "title": "Sear second side and baste",
+          "file": "media/steak-sandwich/step-09.webp",
+          "action": "Flip steak. Lower heat, add steak butter, crushed garlic and thyme sprigs. Spoon butter over steak and turn as needed.",
+          "checkpoint": "Aromatic foaming butter and deep color.",
+          "status": "required"
+        },
+        {
+          "step": 12,
+          "title": "Slice and assemble",
+          "file": "media/steak-sandwich/step-12.webp",
+          "action": "Slice steak thinly across grain. Spread aioli on cut faces, layer shallots, mushrooms and steak, then close rolls. Serve immediately.",
+          "checkpoint": "Layers distinct, bread not soaked.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "golden-chicken",
+      "version": 2,
+      "title": "Bistro golden chicken & crispy potatoes",
+      "hero": {
+        "file": "media/golden-chicken/hero.webp",
+        "brief": "Crisp potatoes, earthy mushrooms and glossy butter jus.",
+        "ingredients": [
+          "1 lb thin-sliced chicken breast",
+          "2 tbsp all-purpose flour",
+          "1 tbsp olive or avocado oil",
+          "1 tbsp butter",
+          "¾ tsp kosher salt",
+          "½ tsp black pepper",
+          "½ tsp paprika",
+          "1 lb yellow baby potatoes",
+          "2 tbsp olive or avocado oil",
+          "¾ tsp kosher salt",
+          "½ tsp garlic powder",
+          "½ tsp paprika",
+          "½ tsp black pepper",
+          "8 oz mushrooms",
+          "1 large yellow onion",
+          "4 garlic cloves",
+          "2 tbsp butter, divided",
+          "¾ cup chicken stock (or water)",
+          "1 tsp balsamic or lemon (optional)",
+          "Salt and pepper to taste",
+          "Parsley (optional)"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 4,
+          "title": "Dry and season the potatoes",
+          "file": "media/golden-chicken/step-04.webp",
+          "action": "Drain the soaked potatoes thoroughly. Spread on a clean towel or paper towels and pat every cut face dry. Toss with the potato oil, salt, garlic powder, paprika and pepper.",
+          "checkpoint": "No water droplets; a light coating of oil and seasoning.",
+          "status": "required"
+        },
+        {
+          "step": 5,
+          "title": "Roast, cut-side down",
+          "file": "media/golden-chicken/step-05.webp",
+          "action": "Spread the potatoes on a metal sheet pan with space between them, flat faces down. Put in the hot oven. Set 30 minutes for the first check; plan to flip then roast another 10–15 minutes.",
+          "checkpoint": "Potatoes are spaced, not piled. The tray is in the center of the oven.",
+          "status": "required"
+        },
+        {
+          "step": 7,
+          "title": "Sear the first side",
+          "file": "media/golden-chicken/step-07.webp",
+          "action": "Lay cutlets away from you in one layer with room between them. Leave them undisturbed for about 2 minutes, then check one edge with tongs.",
+          "checkpoint": "A golden underside and easy release from the pan.",
+          "status": "required"
+        },
+        {
+          "step": 9,
+          "title": "Brown the mushrooms",
+          "file": "media/golden-chicken/step-09.webp",
+          "action": "Add 1 tbsp of the jus butter to the same skillet over medium-high heat. Add mushrooms and spread them out. Initially they release liquid; let it evaporate, then stir every minute or two until browned.",
+          "checkpoint": "Little or no standing liquid; deep brown edges.",
+          "status": "required"
+        },
+        {
+          "step": 10,
+          "title": "Soften the onions",
+          "file": "media/golden-chicken/step-10.webp",
+          "action": "Reduce to medium. Leave the mushrooms in the skillet and add all the onion with a pinch of salt. Stir every minute or two, scraping loose browned bits.",
+          "checkpoint": "Soft, golden, sweet-smelling onion strips.",
+          "status": "required"
+        },
+        {
+          "step": 13,
+          "title": "Reduce the jus",
+          "file": "media/golden-chicken/step-13.webp",
+          "action": "Bring the stock to a steady simmer over medium heat. Leave uncovered, stir occasionally and watch the liquid level until roughly half remains.",
+          "checkpoint": "Liquid lightly coats a spoon; it is not watery.",
+          "status": "required"
+        },
+        {
+          "step": 14,
+          "title": "Finish the sauce",
+          "file": "media/golden-chicken/step-14.webp",
+          "action": "Turn off the burner and stir in the final tablespoon of cold butter. Add optional balsamic or lemon a little at a time; taste before adding salt.",
+          "checkpoint": "Glossy sauce that coats a spoon.",
+          "status": "required"
+        },
+        {
+          "step": 15,
+          "title": "Warm the chicken and plate",
+          "file": "media/golden-chicken/step-15.webp",
+          "action": "Return the cooked cutlets and collected juices to the skillet. Warm gently on low for 1–2 minutes without hard boiling. Divide chicken and potatoes between two plates; spoon jus over chicken and leave potatoes beside it.",
+          "checkpoint": "Hot chicken, glossy jus, crisp potato surfaces.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "poulet-citron",
+      "version": 2,
+      "title": "Poulet au citron",
+      "hero": {
+        "file": "media/poulet-citron/hero.webp",
+        "brief": "Lemon, herbs and a silky pan sauce.",
+        "ingredients": [
+          "2 large boneless skinless chicken thighs (10–12 oz total)",
+          "1 tbsp all-purpose flour",
+          "2 tsp olive or avocado oil",
+          "Kosher salt and black pepper",
+          "1 large shallot, finely diced",
+          "3 garlic cloves (2 minced, 1 crushed)",
+          "1 lemon (juice and zest)",
+          "3 fresh thyme sprigs",
+          "½ cup chicken stock",
+          "3 tbsp unsalted butter (2 tbsp cold)",
+          "½ tsp Dijon mustard (optional)"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 3,
+          "title": "Season chicken",
+          "file": "media/poulet-citron/step-03.webp",
+          "action": "Pat thighs dry, unfold and trim loose fat. Season both sides with salt and pepper and dust with tablespoon flour. Shake excess off.",
+          "checkpoint": "Thin, dry coating.",
+          "status": "required"
+        },
+        {
+          "step": 5,
+          "title": "Sear smooth side",
+          "file": "media/poulet-citron/step-05.webp",
+          "action": "Lay thighs smooth-side down away from you. Leave undisturbed until golden and easy to lift.",
+          "checkpoint": "Deep golden crust.",
+          "status": "required"
+        },
+        {
+          "step": 7,
+          "title": "Butter-baste",
+          "file": "media/poulet-citron/step-07.webp",
+          "action": "Lower to medium-low. Add one tablespoon butter, crushed garlic and two thyme sprigs. Tilt pan carefully and spoon foaming butter over thighs.",
+          "checkpoint": "Fragrant butter, golden surface.",
+          "status": "required"
+        },
+        {
+          "step": 10,
+          "title": "Sweat shallot and garlic",
+          "file": "media/poulet-citron/step-10.webp",
+          "action": "Over medium heat stir shallot until soft, then add minced garlic for 30 seconds.",
+          "checkpoint": "Translucent shallot and fragrant garlic.",
+          "status": "required"
+        },
+        {
+          "step": 11,
+          "title": "Deglaze and reduce",
+          "file": "media/poulet-citron/step-11.webp",
+          "action": "Pour stock into skillet; scrape fond. Add one tablespoon lemon juice, leaves from remaining thyme sprig and optional Dijon. Simmer to about half volume.",
+          "checkpoint": "Sauce lightly coats spoon.",
+          "status": "required"
+        },
+        {
+          "step": 12,
+          "title": "Mount with cold butter",
+          "file": "media/poulet-citron/step-12.webp",
+          "action": "Remove pan from heat. Whisk in cold butter cubes gradually. Add zest and resting juices; taste for salt, pepper and lemon.",
+          "checkpoint": "Glossy emulsified sauce.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "mushroom-veloute",
+      "version": 2,
+      "title": "Wild mushroom velouté",
+      "hero": {
+        "file": "media/mushroom-veloute/hero.webp",
+        "brief": "Deeply browned mushrooms and a velvety finish.",
+        "ingredients": [
+          "1 lb cremini mushrooms, sliced ¼ inch",
+          "4 oz shiitake caps, stems removed",
+          "4 oz oyster mushrooms, torn (reserve 1 oz)",
+          "2 shallots, finely diced",
+          "½ head garlic",
+          "3 thyme sprigs",
+          "1 bay leaf",
+          "3 tbsp unsalted butter, divided",
+          "1 tbsp olive oil, plus extra if needed",
+          "1 tbsp all-purpose flour",
+          "¼ cup dry white wine or extra stock",
+          "3 cups chicken stock",
+          "½ cup heavy cream",
+          "½ tsp sherry vinegar",
+          "Kosher salt and black pepper"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 1,
+          "title": "Roast the garlic",
+          "file": "media/mushroom-veloute/step-01.webp",
+          "action": "Preheat oven to 400°F. Cut across top of half garlic head, drizzle with a little olive oil, wrap in foil and roast until cloves are tender.",
+          "checkpoint": "Cloves squeeze out easily; golden, not burnt.",
+          "status": "required"
+        },
+        {
+          "step": 5,
+          "title": "Brown mushrooms in batches",
+          "file": "media/mushroom-veloute/step-05.webp",
+          "action": "Add a single loose layer of mushrooms. Leave undisturbed briefly, then stir occasionally until released water evaporates and edges brown. Move browned pieces to a bowl; repeat, adding oil if necessary.",
+          "checkpoint": "Brown edges and little standing liquid.",
+          "status": "required"
+        },
+        {
+          "step": 8,
+          "title": "Cook the flour",
+          "file": "media/mushroom-veloute/step-08.webp",
+          "action": "Add thyme sprigs and flour. Stir to coat mushrooms; cook briefly so raw flour flavor dissipates.",
+          "checkpoint": "Thin flour coating; no dry pockets.",
+          "status": "required"
+        },
+        {
+          "step": 11,
+          "title": "Blend safely",
+          "file": "media/mushroom-veloute/step-11.webp",
+          "action": "Turn off heat. Remove bay leaf and thyme stems. Keep immersion blender head submerged and blend until smooth, avoiding pot base. For countertop blender, work in small vented batches following its hot-liquid instructions.",
+          "checkpoint": "Uniform smooth soup.",
+          "status": "required"
+        },
+        {
+          "step": 13,
+          "title": "Brown the final butter",
+          "file": "media/mushroom-veloute/step-13.webp",
+          "action": "In a light skillet melt remaining tablespoon butter over medium-low. Stir until milk solids turn amber and smell nutty, then pour into bowl promptly.",
+          "checkpoint": "Amber flecks, nutty aroma.",
+          "status": "required"
+        },
+        {
+          "step": 15,
+          "title": "Finish and serve",
+          "file": "media/mushroom-veloute/step-15.webp",
+          "action": "Stir most browned butter into soup. Add sherry vinegar gradually up to ½ tsp, taste for salt and pepper. Ladle into warm bowls and finish with crisp mushrooms and remaining butter.",
+          "checkpoint": "Balanced earthy flavor, glossy finish.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "leek-potato",
+      "version": 2,
+      "title": "Leek & potato soup",
+      "hero": {
+        "file": "media/leek-potato/hero.webp",
+        "brief": "A classic silky soup with sweet leeks.",
+        "ingredients": [
+          "3 leeks",
+          "600 g potatoes",
+          "30 g butter",
+          "800 ml low-sodium stock",
+          "100 ml heavy cream",
+          "Salt and pepper to taste"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 2,
+          "title": "Wash thoroughly",
+          "file": "media/leek-potato/step-02.webp",
+          "action": "Fan layers under cool running water, then slice thinly into half-moons. Rinse in bowl of water and lift pieces out, leaving grit behind.",
+          "checkpoint": "No visible sand between layers.",
+          "status": "required"
+        },
+        {
+          "step": 5,
+          "title": "Sweat leeks",
+          "file": "media/leek-potato/step-05.webp",
+          "action": "Add leeks and pinch salt. Stir occasionally until soft and sweet, without browning. Partially cover if needed.",
+          "checkpoint": "Translucent, tender leeks.",
+          "status": "required"
+        },
+        {
+          "step": 7,
+          "title": "Simmer gently",
+          "file": "media/leek-potato/step-07.webp",
+          "action": "When bubbling, reduce to low or medium-low. Cover partially and cook until a fork slides easily through cubes.",
+          "checkpoint": "Potatoes tender enough to crush.",
+          "status": "required"
+        },
+        {
+          "step": 8,
+          "title": "Blend briefly",
+          "file": "media/leek-potato/step-08.webp",
+          "action": "Turn heat off. Submerge immersion blender and pulse just until smooth; or mash for rustic texture.",
+          "checkpoint": "Even, creamy consistency.",
+          "status": "required"
+        },
+        {
+          "step": 10,
+          "title": "Serve",
+          "file": "media/leek-potato/step-10.webp",
+          "action": "Ladle into warm bowls. Serve immediately or portion for storage.",
+          "checkpoint": "Soup coats spoon lightly.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "tomato-soup",
+      "version": 2,
+      "title": "Roasted tomato & garlic bisque",
+      "hero": {
+        "file": "media/tomato-soup/hero.webp",
+        "brief": "Slow-roasted tomatoes, garlic and basil.",
+        "ingredients": [
+          "3 lb ripe Roma tomatoes",
+          "1 whole head garlic",
+          "3 tbsp olive oil, divided",
+          "Salt and pepper",
+          "14–28 oz whole peeled San Marzano tomatoes with juices",
+          "¾ large yellow onion, finely diced",
+          "2 tbsp unsalted butter",
+          "1 tbsp tomato paste",
+          "2 cups chicken stock, plus more if needed",
+          "½ cup heavy cream",
+          "⅓ cup freshly grated Parmesan",
+          "12–15 fresh basil leaves",
+          "½ tsp balsamic vinegar",
+          "Salt and pepper to taste"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 2,
+          "title": "Prepare Roma tomatoes",
+          "file": "media/tomato-soup/step-02.webp",
+          "action": "Wash and dry tomatoes, halve lengthwise. Place cut-side up on tray, drizzle with most olive oil and season.",
+          "checkpoint": "Even single layer, cut surfaces exposed.",
+          "status": "required"
+        },
+        {
+          "step": 4,
+          "title": "Roast vegetables",
+          "file": "media/tomato-soup/step-04.webp",
+          "action": "Put tomato tray and garlic packet in oven. Check at 40 min for collapsed tomatoes and tender garlic.",
+          "checkpoint": "Brown tomato edges; garlic squeezes softly.",
+          "status": "required"
+        },
+        {
+          "step": 7,
+          "title": "Cook tomato paste",
+          "file": "media/tomato-soup/step-07.webp",
+          "action": "Stir tomato paste into onions and cook, stirring frequently, until it darkens to brick red.",
+          "checkpoint": "Paste smells sweet and concentrated.",
+          "status": "required"
+        },
+        {
+          "step": 9,
+          "title": "Simmer",
+          "file": "media/tomato-soup/step-09.webp",
+          "action": "Bring soup to gentle simmer uncovered, breaking up canned tomatoes with spoon. Stir occasionally.",
+          "checkpoint": "Steady small bubbles; tomatoes softened.",
+          "status": "required"
+        },
+        {
+          "step": 10,
+          "title": "Blend with basil",
+          "file": "media/tomato-soup/step-10.webp",
+          "action": "Add basil leaves and turn off heat. Blend with submerged immersion blender or small vented batches in hot-liquid-rated countertop blender.",
+          "checkpoint": "Smooth red-orange purée.",
+          "status": "required"
+        },
+        {
+          "step": 11,
+          "title": "Finish cream and cheese",
+          "file": "media/tomato-soup/step-11.webp",
+          "action": "On low heat stir in heavy cream and grated Parmesan until melted. Keep below hard boil.",
+          "checkpoint": "Silky, cohesive soup.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "katsu",
+      "version": 2,
+      "title": "Japanese chicken katsu & ginger-garlic butter rice",
+      "hero": {
+        "file": "media/katsu/hero.webp",
+        "brief": "Golden panko, rice and browned onion ginger butter.",
+        "ingredients": [
+          "4 boneless skinless chicken thighs",
+          "½ cup all-purpose flour",
+          "2 large eggs, beaten",
+          "1½ cups Japanese panko",
+          "¾ tsp kosher salt, or to taste",
+          "½ tsp black pepper",
+          "Neutral oil for ⅓–½ inch depth",
+          "¾ cup uncooked rice",
+          "½ yellow onion, roughly chopped",
+          "4 garlic cloves, crushed, divided",
+          "½-inch piece fresh ginger, crushed",
+          "2 tbsp butter, divided",
+          "¾ tsp soy sauce",
+          "3 tbsp ketchup",
+          "2 tsp soy sauce",
+          "1 tsp honey or brown sugar",
+          "1 tsp rice vinegar",
+          "¼ tsp garlic powder",
+          "Pinch black pepper",
+          "½ tsp oyster sauce (optional)",
+          "1–2 tsp Worcestershire (optional)"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 5,
+          "title": "Set up breading",
+          "file": "media/katsu/step-05.webp",
+          "action": "Place flour in one shallow bowl, beat both eggs in a second and pour Japanese panko into a third. Put a clean tray nearby.",
+          "checkpoint": "Flour, egg, panko in that order.",
+          "status": "required"
+        },
+        {
+          "step": 6,
+          "title": "Coat the chicken",
+          "file": "media/katsu/step-06.webp",
+          "action": "Dust each piece in flour, shaking off excess. Dip into egg until coated and let excess drip. Press gently into panko on both sides. Set on the tray, then rest 5 minutes.",
+          "checkpoint": "Large panko flakes intact; no bare patches.",
+          "status": "required"
+        },
+        {
+          "step": 8,
+          "title": "Fry the first side",
+          "file": "media/katsu/step-08.webp",
+          "action": "Lower one or two thighs into oil with tongs, away from you. Leave space. Fry until the underside is golden.",
+          "checkpoint": "Steady bubbles, amber crust.",
+          "status": "required"
+        },
+        {
+          "step": 9,
+          "title": "Flip and check doneness",
+          "file": "media/katsu/step-09.webp",
+          "action": "Turn each piece carefully. Cook the other side, then check the thickest portion with a thermometer: minimum 165°F (74°C), with about 175°F (79°C) preferred for tender thighs.",
+          "checkpoint": "Both sides golden; safe internal temperature.",
+          "status": "required"
+        },
+        {
+          "step": 11,
+          "title": "Brown onion and aromatics",
+          "file": "media/katsu/step-11.webp",
+          "action": "In the small pan melt 1 tbsp butter over medium. Add the roughly chopped onion, two crushed garlic cloves and crushed ginger. Stir frequently until onion softens and turns golden at its edges.",
+          "checkpoint": "Golden onion, fragrant garlic and ginger.",
+          "status": "required"
+        },
+        {
+          "step": 13,
+          "title": "Fold into the rice",
+          "file": "media/katsu/step-13.webp",
+          "action": "Fluff the warm cooked rice with a rice paddle. Fold the entire butter and onion mixture through the rice, scraping the small pan. Taste before adding seasoning.",
+          "checkpoint": "Evenly distributed glossy onion and garlic.",
+          "status": "required"
+        },
+        {
+          "step": 14,
+          "title": "Slice and serve",
+          "file": "media/katsu/step-14.webp",
+          "action": "Slice the rested chicken into thick strips on a clean board. Plate over or beside the aromatic rice. Serve dipping sauce on the side.",
+          "checkpoint": "Golden amber crust, juicy interior, no soggy underside.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "orange-chicken",
+      "version": 2,
+      "title": "Crispy orange chicken",
+      "hero": {
+        "file": "media/orange-chicken/hero.webp",
+        "brief": "Crisp chicken in a bright, glossy orange glaze.",
+        "ingredients": [
+          "600 g boneless skinless chicken thighs",
+          "2 tbsp soy sauce",
+          "½ tsp ginger (optional)",
+          "⅛ tsp white pepper",
+          "2 tbsp cornstarch for sticky mix",
+          "¾ cup cornstarch for coating",
+          "Neutral oil for 5 mm depth",
+          "1½ tbsp cornstarch",
+          "2 tbsp soy sauce",
+          "1 cup orange juice",
+          "2 tbsp rice vinegar",
+          "⅓ cup + 2 tbsp sugar",
+          "2 tbsp Shaoxing wine (or ¼ cup low-sodium chicken broth)",
+          "1 tsp grated ginger",
+          "¼ tsp kosher/cooking salt",
+          "2 garlic cloves, minced",
+          "2 tsp orange zest",
+          "Cooked rice",
+          "1 green onion, sliced",
+          "Sesame seeds"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 5,
+          "title": "Build the sticky coating",
+          "file": "media/orange-chicken/step-05.webp",
+          "action": "Place chicken in bowl with chicken soy sauce, optional ginger, white pepper and 2 tbsp cornstarch. Mix until every piece has a thin sticky coat.",
+          "checkpoint": "Tacky surface without standing liquid.",
+          "status": "required"
+        },
+        {
+          "step": 6,
+          "title": "Press on the dry coating",
+          "file": "media/orange-chicken/step-06.webp",
+          "action": "Add ¾ cup cornstarch to the coated chicken. Press starch onto all sides, separate pieces and shake off loose excess using a colander or your hands.",
+          "checkpoint": "Dry, uneven starchy coating; pieces separated.",
+          "status": "required"
+        },
+        {
+          "step": 8,
+          "title": "Fry the first batch",
+          "file": "media/orange-chicken/step-08.webp",
+          "action": "Lay pieces into oil with tongs away from you, leaving space. Fry first side until deeply golden (about 1½ minutes as a starting guide), flip and finish other sides.",
+          "checkpoint": "Deep golden crust and 165°F (74°C) at the center.",
+          "status": "required"
+        },
+        {
+          "step": 9,
+          "title": "Drain and fry remaining batches",
+          "file": "media/orange-chicken/step-09.webp",
+          "action": "Transfer cooked pieces to a rack or clean tray. Let oil regain temperature before adding more. Use clean utensils for cooked pieces.",
+          "checkpoint": "Each batch crisp and fully cooked.",
+          "status": "required"
+        },
+        {
+          "step": 12,
+          "title": "Thicken the orange sauce",
+          "file": "media/orange-chicken/step-12.webp",
+          "action": "Whisk the sauce bowl again because starch settles. Pour into skillet and stir continuously as it bubbles until shiny and honey-like. Turn heat down once thick.",
+          "checkpoint": "A glossy glaze that clings to the spoon.",
+          "status": "required"
+        },
+        {
+          "step": 13,
+          "title": "Add the orange zest",
+          "file": "media/orange-chicken/step-13.webp",
+          "action": "Stir in 2 tsp zest after the sauce thickens. Taste with a clean spoon and adjust if necessary.",
+          "checkpoint": "Fresh orange aroma and balanced glaze.",
+          "status": "required"
+        },
+        {
+          "step": 14,
+          "title": "Toss and serve immediately",
+          "file": "media/orange-chicken/step-14.webp",
+          "action": "Add the fried chicken to the glaze and fold quickly with a spatula just until coated. Serve over hot rice and finish with scallions and sesame.",
+          "checkpoint": "Glaze clings to crisp pieces instead of pooling.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "pork-belly",
+      "version": 2,
+      "title": "Sticky Korean-style pork belly",
+      "hero": {
+        "file": "media/pork-belly/hero.webp",
+        "brief": "Caramelized pork with a sweet-spicy glaze.",
+        "ingredients": [
+          "400 g skinless pork belly slices",
+          "1 tbsp gochujang",
+          "1 tbsp soy sauce",
+          "1 tbsp honey",
+          "1 tsp sesame oil",
+          "2 garlic cloves, minced",
+          "1 tsp rice vinegar",
+          "Cooked rice (about 2 cups)"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 4,
+          "title": "Mix glaze",
+          "file": "media/pork-belly/step-04.webp",
+          "action": "Whisk gochujang, soy, honey, sesame oil, garlic and vinegar until smooth.",
+          "checkpoint": "Thick but stirrable paste.",
+          "status": "required"
+        },
+        {
+          "step": 6,
+          "title": "Render first side",
+          "file": "media/pork-belly/step-06.webp",
+          "action": "Lay pork in one layer away from you. Cook until fat starts releasing and underside browns.",
+          "checkpoint": "Gentle sizzling and golden patches.",
+          "status": "required"
+        },
+        {
+          "step": 7,
+          "title": "Turn and continue",
+          "file": "media/pork-belly/step-07.webp",
+          "action": "Flip periodically, adjusting heat for thickness until browned and fat rendered. Check thickest piece reaches at least 145°F (63°C). Rest at least 3 minutes on clean plate.",
+          "checkpoint": "Browned surfaces, safe temperature.",
+          "status": "required"
+        },
+        {
+          "step": 9,
+          "title": "Glaze",
+          "file": "media/pork-belly/step-09.webp",
+          "action": "Return rested pork to skillet over low heat. Add glaze, turn pieces and cook briefly until sticky, then turn off heat.",
+          "checkpoint": "Shiny coating that clings.",
+          "status": "required"
+        },
+        {
+          "step": 10,
+          "title": "Plate",
+          "file": "media/pork-belly/step-10.webp",
+          "action": "Fluff rice into bowls and top with glazed pork. Serve immediately.",
+          "checkpoint": "Sticky glaze and warm rice.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "tacos",
+      "version": 2,
+      "title": "Ribeye chimichurri tacos",
+      "hero": {
+        "file": "media/tacos/hero.webp",
+        "brief": "Seared steak, bright herbs and charred corn.",
+        "ingredients": [
+          "25 g parsley",
+          "2 garlic cloves",
+          "3 tbsp olive oil",
+          "1 tbsp red wine vinegar",
+          "Chili flakes, to taste",
+          "Salt and pepper",
+          "350 g ribeye",
+          "2 ears corn",
+          "1 tsp neutral oil",
+          "Salt and pepper",
+          "6 tortillas"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 2,
+          "title": "Mix chimichurri",
+          "file": "media/tacos/step-02.webp",
+          "action": "Mince garlic; mix with parsley, olive oil, red wine vinegar, chili flakes, salt and pepper. Set aside.",
+          "checkpoint": "Loose herb sauce with oil and acid.",
+          "status": "required"
+        },
+        {
+          "step": 4,
+          "title": "Char corn",
+          "file": "media/tacos/step-04.webp",
+          "action": "Heat suitable skillet over medium-high. Rub corn with half the neutral oil and turn every few minutes until browned in patches.",
+          "checkpoint": "Charred kernels, tender bite.",
+          "status": "required"
+        },
+        {
+          "step": 5,
+          "title": "Cut kernels",
+          "file": "media/tacos/step-05.webp",
+          "action": "Cool corn until safe to handle. Stand flat end on board and slice kernels down from cob, keeping fingers clear.",
+          "checkpoint": "Kernels detached, not cob chunks.",
+          "status": "required"
+        },
+        {
+          "step": 7,
+          "title": "Sear first side",
+          "file": "media/tacos/step-07.webp",
+          "action": "Heat skillet over medium-high. Lay steak away from you and leave until deep brown crust.",
+          "checkpoint": "Crust releases without force.",
+          "status": "required"
+        },
+        {
+          "step": 9,
+          "title": "Rest and slice",
+          "file": "media/tacos/step-09.webp",
+          "action": "Rest steak at least 3 minutes on clean plate, then cut thin strips across grain.",
+          "checkpoint": "Thin tender strips; juices retained.",
+          "status": "required"
+        },
+        {
+          "step": 11,
+          "title": "Assemble",
+          "file": "media/tacos/step-11.webp",
+          "action": "Divide steak and charred corn among tortillas, spoon chimichurri over and serve immediately.",
+          "checkpoint": "Bright herb finish and warm tortilla.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "egg-bites",
+      "version": 2,
+      "title": "Gruyère & spinach egg bites",
+      "hero": {
+        "file": "media/egg-bites/hero.webp",
+        "brief": "Tender savory egg cups for the week.",
+        "ingredients": [
+          "3 large eggs",
+          "¾ cup liquid egg whites",
+          "1 tbsp whole milk",
+          "¼ tsp kosher salt",
+          "¼ tsp black pepper",
+          "2 oz Gruyère, freshly grated",
+          "1 cup baby spinach",
+          "1 tsp unsalted butter",
+          "Butter or cooking spray for tin"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 3,
+          "title": "Wilt spinach",
+          "file": "media/egg-bites/step-03.webp",
+          "action": "Melt 1 tsp butter in skillet over medium heat. Add spinach and stir just until collapsed.",
+          "checkpoint": "Bright green wilted leaves.",
+          "status": "required"
+        },
+        {
+          "step": 4,
+          "title": "Remove excess liquid",
+          "file": "media/egg-bites/step-04.webp",
+          "action": "Transfer spinach to plate or strainer, let cool slightly, then press out moisture with a spoon.",
+          "checkpoint": "Spinach no longer dripping.",
+          "status": "required"
+        },
+        {
+          "step": 6,
+          "title": "Combine filling",
+          "file": "media/egg-bites/step-06.webp",
+          "action": "Stir cooled spinach and Gruyère into egg mixture, separating clumps with fork.",
+          "checkpoint": "Evenly dispersed filling.",
+          "status": "required"
+        },
+        {
+          "step": 7,
+          "title": "Fill the tin",
+          "file": "media/egg-bites/step-07.webp",
+          "action": "Spoon mixture evenly into six wells. Distribute cheese and spinach first, then top with remaining egg mixture, leaving headspace.",
+          "checkpoint": "Similar fill height in each cup.",
+          "status": "required"
+        },
+        {
+          "step": 8,
+          "title": "Bake",
+          "file": "media/egg-bites/step-08.webp",
+          "action": "Place tin on center rack. Check at 22 minutes. Bake until centers just set and an instant-read thermometer inserted into a center reaches 160°F (71°C).",
+          "checkpoint": "Centers do not flow or jiggle like liquid.",
+          "status": "required"
+        },
+        {
+          "step": 10,
+          "title": "Release and serve",
+          "file": "media/egg-bites/step-10.webp",
+          "action": "Run silicone spatula around each edge and lift gently. Serve warm or portion for later.",
+          "checkpoint": "Intact, tender egg bites.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "choc-chip",
+      "version": 2,
+      "title": "Classic 36-hour chocolate chip cookies",
+      "hero": {
+        "file": "media/choc-chip/hero.webp",
+        "brief": "Deep caramel flavor, crisp edges and chewy centers.",
+        "ingredients": [
+          "284 g (2¼ cups) all-purpose flour",
+          "1 tsp baking soda",
+          "¼ tsp fine salt with salted butter OR 1 tsp with unsalted butter",
+          "227 g (1 cup) salted butter, softened (or unsalted with adjusted salt)",
+          "160 g (¾ cup packed) brown sugar",
+          "100 g (½ cup) granulated sugar",
+          "2 large eggs",
+          "2 tsp vanilla extract",
+          "340 g (2 cups) semisweet chocolate chips"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 3,
+          "title": "Cream butter and sugars",
+          "file": "media/choc-chip/step-03.webp",
+          "action": "Put softened butter, brown sugar and granulated sugar in mixer bowl. Beat on medium until creamy and slightly fluffy, scraping bowl once.",
+          "checkpoint": "Creamy, lighter mixture with no hard butter lumps.",
+          "status": "required"
+        },
+        {
+          "step": 6,
+          "title": "Add dry ingredients in two additions",
+          "file": "media/choc-chip/step-06.webp",
+          "action": "Add half the flour mixture and mix on low just until incorporated. Add the rest; stop as soon as only a few flour streaks remain.",
+          "checkpoint": "Soft dough; no large dry pockets.",
+          "status": "required"
+        },
+        {
+          "step": 7,
+          "title": "Fold in chocolate",
+          "file": "media/choc-chip/step-07.webp",
+          "action": "Add all 340 g chips and fold with a spatula until evenly distributed and remaining flour disappears.",
+          "checkpoint": "Chocolate throughout dough.",
+          "status": "required"
+        },
+        {
+          "step": 8,
+          "title": "Portion the dough",
+          "file": "media/choc-chip/step-08.webp",
+          "action": "Weigh portions of 45–50 g. Shape gently into rounded balls, leaving them tall rather than flattened. Place in covered containers with room between.",
+          "checkpoint": "Even-sized rounded dough balls.",
+          "status": "required"
+        },
+        {
+          "step": 11,
+          "title": "Space the chilled dough",
+          "file": "media/choc-chip/step-11.webp",
+          "action": "Place cold rounded dough balls about 3 inches apart. Start with a test cookie or small batch to learn how your oven behaves.",
+          "checkpoint": "Plenty of room to spread.",
+          "status": "required"
+        },
+        {
+          "step": 12,
+          "title": "Bake and inspect",
+          "file": "media/choc-chip/step-12.webp",
+          "action": "Bake at 350°F. At 12 minutes, inspect through the door or open briefly if needed. Continue in 1–2 minute increments until edges are golden and centers softly set, not wet.",
+          "checkpoint": "Golden edges, soft center without raw-looking wet dough.",
+          "status": "required"
+        },
+        {
+          "step": 14,
+          "title": "Cool and evaluate",
+          "file": "media/choc-chip/step-14.webp",
+          "action": "Cool until the center settles. Check the first cookie for gently crisp edges and a soft chewy middle. Adjust the next batch by one minute if needed.",
+          "checkpoint": "Crisp perimeter, soft chewy middle.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "sugar-cookie",
+      "version": 2,
+      "title": "Brown butter sugar cookies",
+      "hero": {
+        "file": "media/sugar-cookie/hero.webp",
+        "brief": "Nutty butter and a tender, vanilla-rich crumb.",
+        "ingredients": [
+          "170 g unsalted butter",
+          "180 g granulated sugar",
+          "1 large egg",
+          "1 tsp vanilla extract",
+          "230 g all-purpose flour",
+          "½ tsp baking soda",
+          "½ tsp fine salt",
+          "2 tbsp granulated sugar for rolling"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 3,
+          "title": "Brown the butter",
+          "file": "media/sugar-cookie/step-03.webp",
+          "action": "Stir and swirl as butter foams and sputters. Watch milk solids on base; when amber and nutty smelling, remove immediately.",
+          "checkpoint": "Amber flecks, toasted aroma.",
+          "status": "required"
+        },
+        {
+          "step": 6,
+          "title": "Mix wet ingredients",
+          "file": "media/sugar-cookie/step-06.webp",
+          "action": "Whisk browned butter with 180 g sugar, then whisk in egg and vanilla until cohesive.",
+          "checkpoint": "Glossy wet mixture.",
+          "status": "required"
+        },
+        {
+          "step": 7,
+          "title": "Combine dough",
+          "file": "media/sugar-cookie/step-07.webp",
+          "action": "Fold dry mixture into wet with spatula until no dry streaks remain. Stop as soon as combined.",
+          "checkpoint": "Soft dough, not floury.",
+          "status": "required"
+        },
+        {
+          "step": 10,
+          "title": "Portion and roll",
+          "file": "media/sugar-cookie/step-10.webp",
+          "action": "Weigh 30–35 g balls, roll lightly in extra sugar and space 3 inches apart.",
+          "checkpoint": "Rounded, evenly sized portions.",
+          "status": "required"
+        },
+        {
+          "step": 11,
+          "title": "Bake a test cookie",
+          "file": "media/sugar-cookie/step-11.webp",
+          "action": "Bake one cookie first and inspect at 10 minutes. Edges should be set and center softly set, not wet. Bake remaining dough in batches using adjusted time.",
+          "checkpoint": "Light golden edge, tender center.",
+          "status": "required"
+        },
+        {
+          "step": 12,
+          "title": "Cool",
+          "file": "media/sugar-cookie/step-12.webp",
+          "action": "Leave on tray five minutes, then lift to wire rack. Let cool before tasting.",
+          "checkpoint": "Cookies lift without tearing.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "dark-cookie",
+      "version": 2,
+      "title": "Dark chocolate sea salt cookies",
+      "hero": {
+        "file": "media/dark-cookie/hero.webp",
+        "brief": "Dark chocolate, soft centers and flaky salt.",
+        "ingredients": [
+          "115 g unsalted butter, softened",
+          "120 g brown sugar",
+          "60 g granulated sugar",
+          "1 large egg",
+          "1 tsp vanilla extract",
+          "150 g all-purpose flour",
+          "35 g unsweetened natural cocoa",
+          "½ tsp baking soda",
+          "¼ tsp fine salt",
+          "120 g dark chocolate, chopped",
+          "Flaky sea salt to finish"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 4,
+          "title": "Cream butter and sugars",
+          "file": "media/dark-cookie/step-04.webp",
+          "action": "Beat softened butter and both sugars until smooth and lighter, scraping bowl once.",
+          "checkpoint": "Creamy texture.",
+          "status": "required"
+        },
+        {
+          "step": 6,
+          "title": "Fold in dry mixture",
+          "file": "media/dark-cookie/step-06.webp",
+          "action": "Add dry ingredients in two additions and mix gently until almost combined.",
+          "checkpoint": "Thick dark dough.",
+          "status": "required"
+        },
+        {
+          "step": 7,
+          "title": "Fold chocolate in",
+          "file": "media/dark-cookie/step-07.webp",
+          "action": "Use spatula to distribute chopped chocolate and remove last dry streaks.",
+          "checkpoint": "Chunks throughout.",
+          "status": "required"
+        },
+        {
+          "step": 10,
+          "title": "Portion",
+          "file": "media/dark-cookie/step-10.webp",
+          "action": "Scoop 35–40 g balls and space 3 inches apart. Reserve a few for test batch.",
+          "checkpoint": "Similar rounded portions.",
+          "status": "required"
+        },
+        {
+          "step": 11,
+          "title": "Bake and check",
+          "file": "media/dark-cookie/step-11.webp",
+          "action": "Bake a test cookie first; check at 10 minutes. Edges should feel set and center softly set, not visibly wet. Repeat in batches.",
+          "checkpoint": "Matte set edges; center soft.",
+          "status": "required"
+        },
+        {
+          "step": 12,
+          "title": "Finish and cool",
+          "file": "media/dark-cookie/step-12.webp",
+          "action": "Sprinkle a little flaky salt on warm cookies. Rest on sheet five minutes, then transfer to rack.",
+          "checkpoint": "Salt adheres, cookie lifts intact.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "gougeres",
+      "version": 2,
+      "title": "Gruyère, garlic & thyme gougères",
+      "hero": {
+        "file": "media/gougeres/hero.webp",
+        "brief": "Airy savory choux with nutty cheese.",
+        "ingredients": [
+          "¼ cup whole milk",
+          "¼ cup water",
+          "57 g (4 tbsp) unsalted butter",
+          "63 g (½ cup) all-purpose flour",
+          "2 large eggs, beaten",
+          "¼ tsp kosher salt",
+          "85 g (3 oz) Gruyère, freshly grated",
+          "28 g (1 oz) Parmesan, freshly grated",
+          "1 garlic clove, finely grated",
+          "1 tsp fresh thyme leaves",
+          "¼ tsp black pepper",
+          "Pinch nutmeg"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 5,
+          "title": "Add the flour",
+          "file": "media/gougeres/step-05.webp",
+          "action": "Tip all flour into the hot mixture at once. Stir vigorously with a wooden spoon or spatula until it forms a thick mass.",
+          "checkpoint": "No loose flour; dough begins pulling from sides.",
+          "status": "required"
+        },
+        {
+          "step": 6,
+          "title": "Dry the choux dough",
+          "file": "media/gougeres/step-06.webp",
+          "action": "Reduce to medium-low. Press and fold dough against the base and sides repeatedly to drive off extra moisture.",
+          "checkpoint": "Smooth ball, thin starchy film on stainless pan.",
+          "status": "required"
+        },
+        {
+          "step": 8,
+          "title": "Incorporate eggs gradually",
+          "file": "media/gougeres/step-08.webp",
+          "action": "Add beaten eggs in several small additions, stirring until each disappears. Near the end add only a teaspoon or two at a time.",
+          "checkpoint": "Dough may split initially but becomes glossy after mixing.",
+          "status": "required"
+        },
+        {
+          "step": 9,
+          "title": "Check the V shape",
+          "file": "media/gougeres/step-09.webp",
+          "action": "Lift spatula slowly. Stop adding egg when a thick V hangs from it and a mound holds shape.",
+          "checkpoint": "Glossy thick ribbon, not runny batter.",
+          "status": "required"
+        },
+        {
+          "step": 11,
+          "title": "Shape the puffs",
+          "file": "media/gougeres/step-11.webp",
+          "action": "Scoop rounded tablespoon-sized mounds onto parchment 2 inches apart. Smooth sharp peaks with a damp fingertip and sprinkle reserved cheese over tops.",
+          "checkpoint": "12–15 evenly sized mounds that hold shape.",
+          "status": "required"
+        },
+        {
+          "step": 13,
+          "title": "Lower oven temperature",
+          "file": "media/gougeres/step-13.webp",
+          "action": "Without opening door, reduce to 350°F (177°C). Bake until deeply golden and firm; add a few minutes if pale.",
+          "checkpoint": "Dry, deeply golden shells that hold their height.",
+          "status": "required"
+        },
+        {
+          "step": 14,
+          "title": "Dry and serve",
+          "file": "media/gougeres/step-14.webp",
+          "action": "Turn oven off and crack door for 3–5 minutes. Transfer to wire rack for another 5 minutes. Serve warm.",
+          "checkpoint": "Airy center; dry crisp exterior.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "artisan-bread",
+      "version": 2,
+      "title": "Dutch oven artisan bread",
+      "hero": {
+        "file": "media/artisan-bread/hero.webp",
+        "brief": "A crackling crust and open, rustic crumb.",
+        "ingredients": [
+          "400 g bread flour",
+          "320 g water",
+          "8 g fine salt",
+          "1 g instant yeast",
+          "Extra flour for shaping"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 3,
+          "title": "Mix dough",
+          "file": "media/artisan-bread/step-03.webp",
+          "action": "Whisk flour, salt and yeast in bowl. Add water and stir with spoon or damp hand until no dry flour remains.",
+          "checkpoint": "Shaggy sticky mass.",
+          "status": "required"
+        },
+        {
+          "step": 4,
+          "title": "Cover and ferment",
+          "file": "media/artisan-bread/step-04.webp",
+          "action": "Cover bowl and leave at cool room temperature, around 65–70°F (18–21°C), until dough expands and bubbles. Check earlier if room is warmer.",
+          "checkpoint": "Bubbles across surface, expanded dough.",
+          "status": "required"
+        },
+        {
+          "step": 6,
+          "title": "Shape loaf",
+          "file": "media/artisan-bread/step-06.webp",
+          "action": "Fold edges toward center, then turn seam-side down. Use scraper or hands to create gentle surface tension into a round.",
+          "checkpoint": "Round loaf with taut surface.",
+          "status": "required"
+        },
+        {
+          "step": 7,
+          "title": "Proof",
+          "file": "media/artisan-bread/step-07.webp",
+          "action": "Place seam-side down on rated parchment or floured proofing surface and cover loosely. Let puff slightly.",
+          "checkpoint": "Dough looks expanded and springs back slowly after gentle poke.",
+          "status": "required"
+        },
+        {
+          "step": 9,
+          "title": "Transfer and score",
+          "file": "media/artisan-bread/step-09.webp",
+          "action": "Place dough in vessel carefully, using rated parchment sling if suitable. Make shallow slash with sharp blade if comfortable. Cover with lid.",
+          "checkpoint": "Dough centered, no paper overhang near elements.",
+          "status": "required"
+        },
+        {
+          "step": 11,
+          "title": "Uncover and brown",
+          "file": "media/artisan-bread/step-11.webp",
+          "action": "Using dry mitts, carefully remove lid away from face. Continue baking until deeply brown and center about 200–210°F (93–99°C).",
+          "checkpoint": "Crisp brown crust; fully baked interior.",
+          "status": "required"
+        },
+        {
+          "step": 12,
+          "title": "Cool before slicing",
+          "file": "media/artisan-bread/step-12.webp",
+          "action": "Lift loaf to rack carefully; cool completely or at least an hour before cutting.",
+          "checkpoint": "Crust crackles, crumb sets.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "brioche",
+      "version": 2,
+      "title": "French butter brioche",
+      "hero": {
+        "file": "media/brioche/hero.webp",
+        "brief": "Tender enriched bread with a golden crust.",
+        "ingredients": [
+          "350 g bread flour",
+          "3 large eggs",
+          "70 g whole milk",
+          "40 g granulated sugar",
+          "7 g salt",
+          "5 g instant yeast",
+          "150 g unsalted butter, softened",
+          "1 egg for wash",
+          "Butter for loaf pan"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 4,
+          "title": "Develop gluten",
+          "file": "media/brioche/step-04.webp",
+          "action": "Knead at manufacturer-approved low speed until dough becomes elastic and stretches into a thin film when pulled gently.",
+          "checkpoint": "Dough stretches rather than tearing immediately.",
+          "status": "required"
+        },
+        {
+          "step": 5,
+          "title": "Add softened butter gradually",
+          "file": "media/brioche/step-05.webp",
+          "action": "Add butter a few cubes at a time, waiting for each addition to absorb before adding more. Scrape bowl if needed.",
+          "checkpoint": "Dough becomes smooth and glossy again.",
+          "status": "required"
+        },
+        {
+          "step": 6,
+          "title": "Check dough",
+          "file": "media/brioche/step-06.webp",
+          "action": "Stretch a small piece between fingers to see whether it forms a thin translucent window before tearing.",
+          "checkpoint": "Smooth elastic windowpane.",
+          "status": "required"
+        },
+        {
+          "step": 9,
+          "title": "Shape loaf",
+          "file": "media/brioche/step-09.webp",
+          "action": "Grease loaf pan. Divide cold dough into 3–4 equal pieces, gently shape each into a smooth ball and arrange in pan.",
+          "checkpoint": "Even pieces with seams underneath.",
+          "status": "required"
+        },
+        {
+          "step": 10,
+          "title": "Final proof",
+          "file": "media/brioche/step-10.webp",
+          "action": "Cover loosely and let rise until very puffy, near pan rim, and gentle indentation returns slowly.",
+          "checkpoint": "Soft, airy dough, no butter pooling.",
+          "status": "required"
+        },
+        {
+          "step": 12,
+          "title": "Bake",
+          "file": "media/brioche/step-12.webp",
+          "action": "Bake on center rack until deep golden and internal temperature about 190°F (88°C). Tent loosely with foil if top browns too quickly.",
+          "checkpoint": "Golden top, center baked.",
+          "status": "required"
+        },
+        {
+          "step": 13,
+          "title": "Cool",
+          "file": "media/brioche/step-13.webp",
+          "action": "Rest in pan 10 minutes, then turn out onto rack and cool before slicing.",
+          "checkpoint": "Loaf holds shape, crumb set.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "focaccia",
+      "version": 2,
+      "title": "Rosemary & sea salt focaccia",
+      "hero": {
+        "file": "media/focaccia/hero.webp",
+        "brief": "Olive oil, rosemary and airy interior.",
+        "ingredients": [
+          "500 g bread flour",
+          "400 g water",
+          "10 g fine salt",
+          "5 g instant yeast",
+          "45 ml (3 tbsp) olive oil, divided",
+          "1–2 sprigs rosemary, leaves stripped",
+          "Flaky sea salt to taste"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 2,
+          "title": "Mix dough",
+          "file": "media/focaccia/step-02.webp",
+          "action": "Combine flour, yeast and salt; pour in water and mix until no dry flour remains. Scrape sides.",
+          "checkpoint": "Shaggy wet dough.",
+          "status": "required"
+        },
+        {
+          "step": 4,
+          "title": "First stretch and fold",
+          "file": "media/focaccia/step-04.webp",
+          "action": "With wet hand, lift one edge until resistance, fold over center; repeat on four sides. Cover.",
+          "checkpoint": "Dough tightens slightly.",
+          "status": "required"
+        },
+        {
+          "step": 7,
+          "title": "Bulk rise",
+          "file": "media/focaccia/step-07.webp",
+          "action": "Let dough rise until roughly doubled and visibly bubbly; time varies with room temperature.",
+          "checkpoint": "Puffy surface and bubbles.",
+          "status": "required"
+        },
+        {
+          "step": 9,
+          "title": "Stretch and proof",
+          "file": "media/focaccia/step-09.webp",
+          "action": "Stretch dough gently toward corners. If it springs back, rest 10 minutes then continue. Cover and proof until puffy and bubbly.",
+          "checkpoint": "Dough fills pan and shows bubbles.",
+          "status": "required"
+        },
+        {
+          "step": 11,
+          "title": "Dimple and season",
+          "file": "media/focaccia/step-11.webp",
+          "action": "Oil fingers lightly and press straight down into dough to form dimples without tearing. Drizzle remaining oil and add rosemary and flaky salt.",
+          "checkpoint": "Distinct dimples, visible bubbles.",
+          "status": "required"
+        },
+        {
+          "step": 12,
+          "title": "Bake",
+          "file": "media/focaccia/step-12.webp",
+          "action": "Bake on center rack until top is deeply golden and bottom crisp. Check at 25 minutes.",
+          "checkpoint": "Golden surface, firm edges.",
+          "status": "required"
+        },
+        {
+          "step": 13,
+          "title": "Cool and serve",
+          "file": "media/focaccia/step-13.webp",
+          "action": "Lift bread to rack when safe, allowing steam to escape. Slice once slightly cooled.",
+          "checkpoint": "Crisp base, airy crumb.",
+          "status": "required"
+        }
+      ]
+    },
+    {
+      "id": "pecan-tart",
+      "version": 2,
+      "title": "Maple-bourbon pecan tart",
+      "hero": {
+        "file": "media/pecan-tart/hero.webp",
+        "brief": "Buttery tart shell with a rich pecan filling.",
+        "ingredients": [
+          "125 g (1 cup) all-purpose flour",
+          "70 g (5 tbsp) cold unsalted butter",
+          "30 g (¼ cup) powdered sugar",
+          "Pinch salt",
+          "1 egg yolk",
+          "1 tbsp cold water if needed",
+          "140 g (1¼ cups) pecan halves",
+          "⅓ cup pure maple syrup",
+          "¼ cup brown sugar",
+          "2 large eggs",
+          "2 tbsp melted butter, cooled slightly",
+          "1 tbsp bourbon",
+          "½ tsp vanilla",
+          "Pinch salt",
+          "½ cup crème fraîche",
+          "1 tsp powdered sugar",
+          "½ tsp vanilla"
+        ],
+        "status": "required"
+      },
+      "stages": [
+        {
+          "step": 3,
+          "title": "Rub in butter",
+          "file": "media/pecan-tart/step-03.webp",
+          "action": "Rub butter cubes into dry mix using fingertips until sandy crumbs form with some tiny butter pieces.",
+          "checkpoint": "Coarse sand texture.",
+          "status": "required"
+        },
+        {
+          "step": 4,
+          "title": "Add yolk",
+          "file": "media/pecan-tart/step-04.webp",
+          "action": "Add yolk and mix gently. Squeeze handful: if it holds together, stop. Add cold water a teaspoon at a time only if too dry.",
+          "checkpoint": "Dough holds when pressed.",
+          "status": "required"
+        },
+        {
+          "step": 7,
+          "title": "Line tart pan",
+          "file": "media/pecan-tart/step-07.webp",
+          "action": "Lift dough over 8-inch pan; gently press into corners and up sides. Trim edge. Chill 15 minutes.",
+          "checkpoint": "Even shell with no holes.",
+          "status": "required"
+        },
+        {
+          "step": 8,
+          "title": "Blind-bake with weights",
+          "file": "media/pecan-tart/step-08.webp",
+          "action": "Preheat to 375°F (190°C). Line chilled shell with parchment and fill with pie weights or dry rice to support sides. Set pan on sheet and bake 15 minutes.",
+          "checkpoint": "Edges begin setting.",
+          "status": "required"
+        },
+        {
+          "step": 9,
+          "title": "Finish blind bake",
+          "file": "media/pecan-tart/step-09.webp",
+          "action": "Lift parchment and weights out carefully. Return shell to oven until base looks dry, not wet.",
+          "checkpoint": "Dry lightly colored base.",
+          "status": "required"
+        },
+        {
+          "step": 12,
+          "title": "Fill shell",
+          "file": "media/pecan-tart/step-12.webp",
+          "action": "Arrange toasted pecans in shell, pour filling slowly and keep below rim. Place on baking sheet.",
+          "checkpoint": "Even distribution, no overflow.",
+          "status": "required"
+        },
+        {
+          "step": 13,
+          "title": "Bake tart",
+          "file": "media/pecan-tart/step-13.webp",
+          "action": "Bake at 350°F until edges set and center has only faint wobble, about 200°F (93°C) by probe.",
+          "checkpoint": "Mostly set center, toasted pecans.",
+          "status": "required"
+        },
+        {
+          "step": 15,
+          "title": "Make topping and serve",
+          "file": "media/pecan-tart/step-15.webp",
+          "action": "Whisk crème fraîche, powdered sugar and vanilla; chill. Bring tart out about 30 minutes before serving, slice and add small spoonful topping.",
+          "checkpoint": "Crisp shell and set, moist filling.",
+          "status": "required"
+        }
+      ]
+    }
+  ]
+}

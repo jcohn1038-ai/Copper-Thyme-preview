@@ -1,0 +1,11 @@
+# V1.2 quality gates
+
+User feedback: slow opening/reopening, broken mobile footer, insufficient photography, PDF quality, and burdensome inventory entry. Prioritize reliable direct HTTPS hosting over HTML proxy previews. This branch keeps all 20 recipes and existing local inventory; no billing, merge or public deployment.
+
+Implemented: bundled brand names, native brand dropdown, custom brands, equipment types, multi-select size presets, quantity, edit/search, mobile layout fixes, resilient malformed local-storage and hash handling, lazy image decode, lower reference-image sizes, idle timer throttling, startup shell, generated per-recipe PDFs with download fallback, approved local media slots for app and PDF. Existing images remain reference assets, not exact recipe photographs. No claim of measured iPhone speedup or real-device stability.
+
+Photography: data/media-shot-list.json enumerates 20 heroes and 254 step checkpoints. Recipe records support media.hero and stepDetails[].media with {status:'approved', path:'media/<file>.webp', alt, caption, credit, rights}. Approved files must exist in demo/media and be visually reviewed for correct dish and technique. License and source evidence must be retained. No generic numbered placeholders count as photo coverage. Reference candidates are not approved production photography. PDF builder embeds approved local images. Do not call the app photo-complete until coverage is reviewed.
+
+Hosting acceptance: deploy the tested tree and generated demo/pdfs files under a stable first-party HTTPS origin, not htmlpreview or ephemeral relay; preserve prior demo for rollback. Verify PDF MIME and actual download, cold/warm launch, offline behavior (not promised in this prototype), reopen after lock, Safari back/forward cache, existing inventory and timers, no layout overflow at 375/390/430px including landscape, and real iPhone review. Capture cold/warm load measurements; do not claim speed targets without evidence. All features remain free.
+
+Remaining: real recipe and stage photography, direct hosted testing, full navigation redesign and device accessibility polish, serving scaling, equipment adaptation, account sync. Current output is a review build, not AAA production sign-off.

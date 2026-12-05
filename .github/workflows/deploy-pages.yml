@@ -1,15 +1,24 @@
-name: Deploy preview to GitHub Pages
+name: Deploy editorial preview to GitHub Pages
+
 on:
   push:
-    branches: [main]
+    branches:
+      - prototype/**
+      - preview/**
   workflow_dispatch:
+
+# enablement needs a token that can administer the repo. GITHUB_TOKEN cannot
+# create the Pages site (GitHub rejects `administration` as a workflow scope).
+# After Settings → Pages → Source is GitHub Actions, this job publishes.
 permissions:
   contents: read
   pages: write
   id-token: write
+
 concurrency:
   group: pages
   cancel-in-progress: false
+
 jobs:
   deploy:
     environment:
@@ -17,18 +26,40 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@v4
+
       - name: Prepare site root
         run: |
           mkdir -p _site
-          cp -a demo data _site/
-          cp index.html _site/index.html
+          cp -a demo data docs _site/
+          cat > _site/index.html << 'EOF'
+          <!doctype html>
+          <html lang="en">
+          <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <meta http-equiv="refresh" content="0; url=demo/">
+            <title>Copper & Thyme</title>
+            <link rel="canonical" href="demo/">
+          </head>
+          <body>
+            <p>Redirecting to <a href="demo/">Copper & Thyme editorial preview</a>.</p>
+          </body>
+          </html>
+          EOF
           touch _site/.nojekyll
-      - uses: actions/configure-pages@v5
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
         with:
           enablement: true
-      - uses: actions/upload-pages-artifact@v3
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-      - id: deployment
+
+      - name: Deploy to GitHub Pages
+        id: deployment
         uses: actions/deploy-pages@v4

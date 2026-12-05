@@ -1,0 +1,87 @@
+name: V1 editorial preview
+on:
+  push:
+    branches:
+      - prototype/**
+      - preview/**
+      - content/detailed-cook-alongs
+      - quality/v1-2-mobile
+      - quality/v1-3-local-profile
+      - quality/v1-4-uat
+  pull_request:
+    branches: [main]
+concurrency:
+  group: editorial-preview-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser harness
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+      - name: Start static server and run browser checks
+        run: |
+          python3 -m http.server 8000 > /tmp/copper-thyme-server.log 2>&1 &
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8000/demo/ > /dev/null && break; sleep 1; done
+          node demo/build-pdfs.cjs
+          node demo/smoke.cjs
+      - name: Package standalone demo
+        if: always()
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json, re, base64, urllib.request
+          root=Path('demo')
+          s=(root/'index.html').read_text()
+          s=s.replace('<link rel="stylesheet" href="style.css">','<style>'+ (root/'style.css').read_text()+'</style>')
+          data=(root/'recipes.js').read_text()
+          js=(root/'app.js').read_text()
+          for url in set(re.findall(r'https://images\.unsplash\.com/[^"\s]+',js)):
+              try:
+                  req=urllib.request.Request(url,headers={'User-Agent':'CopperThymePreview/1.0'})
+                  with urllib.request.urlopen(req,timeout=8) as response:
+                      mime=response.headers.get_content_type()
+                      data_bytes=response.read(4000001)
+                  if mime in ('image/jpeg','image/png','image/webp') and len(data_bytes)<=4000000:
+                      js=js.replace(url,'data:'+mime+';base64,'+base64.b64encode(data_bytes).decode())
+                      print('Embedded reference image',len(data_bytes))
+              except Exception as exc:
+                  print('Photo unavailable; using typographic fallback:',str(exc))
+          s=s.replace('<script defer src="recipes.js"></script><script defer src="app.js"></script>','')
+          s=s.replace('</body>','<script>'+data+'\n'+js+'</script></body>')
+          Path('Copper-Thyme-V1.html').write_text(s)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: copper-thyme-v1-preview
+          path: |
+            Copper-Thyme-V1.html
+            preview-*.png
+            demo/pdfs/*.pdf
+
+  webkit-uat:
+    if: github.ref == 'refs/heads/quality/v1-4-uat'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install WebKit browser harness
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps webkit
+      - name: Verify mobile WebKit acceptance cases
+        run: |
+          python3 -m http.server 8000 > /tmp/copper-thyme-webkit.log 2>&1 &
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8000/demo/ > /dev/null && break; sleep 1; done
+          node demo/uat-webkit.cjs
